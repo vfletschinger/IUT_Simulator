@@ -1,0 +1,130 @@
+[gd_scene load_steps=5 format=3 uid="uid://do1a4ve8bakm0"]
+
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Interface.cs" id="1_sqivh"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Control.cs" id="2_5s87n"]
+[ext_resource type="Texture2D" uid="uid://ft0ddsua2qg3" path="res://30-AerialCamera/art/sprites/money-stack.svg" id="3_o3ep2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aehmn"]
+bg_color = Color(1, 0, 0, 0.996078)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+
+[node name="Interface" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 140.0
+offset_right = -1407.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_sqivh")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="CanvasLayer"]
+offset_top = 139.0
+offset_right = 506.0
+offset_bottom = 1081.0
+
+[node name="Titre" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 0
+offset_left = -1.0
+offset_right = 505.0
+offset_bottom = 87.0
+text = "Informations sur le bâtiment
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Texte1" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 81.0
+offset_right = 309.0
+offset_bottom = 174.0
+text = "1) Réputation"
+vertical_alignment = 1
+
+[node name="Texte2" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 175.0
+offset_right = 308.0
+offset_bottom = 259.0
+text = "2) Etat général"
+vertical_alignment = 1
+
+[node name="Texte3" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 258.0
+offset_right = 308.0
+offset_bottom = 346.0
+text = "3) Taux de réussite"
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_5s87n")
+
+[node name="MoneyPanel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = -1.0
+offset_top = -139.0
+offset_right = 506.0
+offset_bottom = -15.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_aehmn")
+
+[node name="moneyIcon" type="TextureRect" parent="Control/MoneyPanel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 12.0
+offset_right = 117.0
+offset_bottom = 110.0
+texture = ExtResource("3_o3ep2")
+expand_mode = 1
+
+[node name="Amount" type="Label" parent="Control/MoneyPanel"]
+layout_mode = 0
+offset_left = 117.0
+offset_top = 20.0
+offset_right = 437.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 56
+text = "10 000"
+vertical_alignment = 1
+
+[node name="Currency" type="Label" parent="Control/MoneyPanel"]
+layout_mode = 0
+offset_left = 449.0
+offset_top = 21.0
+offset_right = 500.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 56
+text = "€"
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 585.0
+offset_top = 31.0
+offset_right = 754.0
+offset_bottom = 161.0
+text = "Add"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 787.0
+offset_top = 59.0
+offset_right = 845.0
+offset_bottom = 110.0
+text = "Remove
+"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]

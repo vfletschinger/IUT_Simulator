@@ -18,17 +18,13 @@ ResourceScriptDirectories=["res://"]
 
 config/name="Tutorials"
 config/tags=PackedStringArray("demo")
-run/main_scene="res://30-AerialCamera/demo.tscn"
+run/main_scene="res://30-AerialCamera/sceneDentree.tscn"
 config/features=PackedStringArray("4.3", "C#")
 config/icon="res://icon.png"
 
 [autoload]
 
-SceneLoader="*res://09-GameLoop/scene_loader.tscn"
-DialogueDisplay="*res://17-BasicDialogue/assets/dialogue_display.tscn"
-SceneTransition="*res://34-SceneTransitions/scene_transition.tscn"
-Inventory="*res://MiniGames/Mini3DRPG/scenes/inventory.tscn"
-Loot="*res://MiniGames/Mini3DRPG/scenes/loot.tscn"
+Global="*res://30-AerialCamera/scripts/Global.cs"
 
 [display]
 
@@ -43,7 +39,7 @@ project/assembly_name="Tutorials"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/MonoCustomResourceRegistry/plugin.cfg")
+enabled=PackedStringArray()
 
 [gui]
 

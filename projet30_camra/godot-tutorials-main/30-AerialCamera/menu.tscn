@@ -1,0 +1,66 @@
+[gd_scene load_steps=6 format=3 uid="uid://dyyo5lbys5hiy"]
+
+[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="1_142xk"]
+[ext_resource type="Texture2D" uid="uid://blws6mryeg0oa" path="res://30-AerialCamera/art/sprites/Robert.jpg" id="2_xkjx0"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonResume.cs" id="3_6pohb"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonQuit.cs" id="4_1q1ra"]
+
+[sub_resource type="Theme" id="Theme_y5373"]
+default_font = ExtResource("1_142xk")
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("3_6pohb")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1912.0
+offset_bottom = 1079.0
+theme = SubResource("Theme_y5373")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_right = 1919.0
+offset_bottom = 1079.0
+texture = ExtResource("2_xkjx0")
+
+[node name="TitreJeu" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 44.0
+offset_right = 1917.0
+offset_bottom = 191.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 87
+text = "Le plus beau des directeurs
+en pause cafe"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+layout_mode = 0
+offset_left = 727.0
+offset_top = 224.0
+offset_right = 1241.0
+offset_bottom = 1041.0
+alignment = 1
+
+[node name="ButtonStart" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+text = "Lancer le jeu"
+
+[node name="ButtonSettings" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+text = "Parametres"
+
+[node name="ButtonCopyright" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+text = "Mentions legales
+"
+
+[node name="ButtonQuit" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+text = "Quitter"
+script = ExtResource("4_1q1ra")
+
+[connection signal="pressed" from="Control/VBoxContainer/ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/ButtonQuit" to="Control/VBoxContainer/ButtonQuit" method="_on_pressed"]
