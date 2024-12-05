@@ -1,4 +1,4 @@
-[gd_scene load_steps=68 format=3 uid="uid://dyo5b516nqm"]
+[gd_scene load_steps=71 format=3 uid="uid://dyo5b516nqm"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/CursorManager.cs" id="1_o35j5"]
 [ext_resource type="PackedScene" uid="uid://colg1y20ehf3j" path="res://30-AerialCamera/art/models/road_straight.glb" id="1_r5bg8"]
@@ -58,6 +58,8 @@
 [ext_resource type="PackedScene" uid="uid://6sp4l1lbtsg1" path="res://30-AerialCamera/art/models/small_buildingA.glb" id="60_pod4o"]
 [ext_resource type="PackedScene" uid="uid://b0jbqtmfc5rma" path="res://30-AerialCamera/art/models/skyscraperA.glb" id="61_kik83"]
 [ext_resource type="PackedScene" uid="uid://cws7onpo2bq44" path="res://30-AerialCamera/art/models/skyscraperD.glb" id="63_07t5i"]
+[ext_resource type="Script" path="res://30-AerialCamera/Control.cs" id="63_wnqwq"]
+[ext_resource type="Texture2D" uid="uid://ft0ddsua2qg3" path="res://30-AerialCamera/money-stack.svg" id="64_3e1kj"]
 [ext_resource type="PackedScene" uid="uid://8svyq2eie284" path="res://30-AerialCamera/art/models/skyscraperE.glb" id="65_nwk5h"]
 [ext_resource type="PackedScene" uid="uid://b8erj8d3krg1q" path="res://30-AerialCamera/art/models/skyscraperF.glb" id="66_33wi1"]
 [ext_resource type="PackedScene" uid="uid://by8nppt27osje" path="res://30-AerialCamera/art/models/light_curved.glb" id="72_kwfdd"]
@@ -87,6 +89,20 @@ size = Vector2(18, 20)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_2my2h"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ch4mn"]
+bg_color = Color(0.890149, 0, 0.223192, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_size = 13
+shadow_offset = Vector2(0, 4.29)
+
 [node name="Root" type="Node3D"]
 
 [node name="CursorManager" type="Node" parent="."]
@@ -104,10 +120,10 @@ shadow_enabled = true
 script = ExtResource("2_dw0ve")
 
 [node name="Camera3D" type="Camera3D" parent="CameraAnchor"]
-transform = Transform3D(0.707107, -0.353553, 0.612373, -5.96046e-08, 0.866026, 0.499999, -0.707107, -0.353553, 0.612373, 38.9829, 13.9774, 8.67226)
+transform = Transform3D(0.707107, -0.353553, 0.612373, -5.96046e-08, 0.866026, 0.499999, -0.707107, -0.353553, 0.612373, 36.3132, 13.9774, 9.8442)
 projection = 1
 current = true
-size = 7.65197
+size = 10.4963
 
 [node name="Ground" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.6107, -0.002, 0)
@@ -1366,6 +1382,1128 @@ mesh = SubResource("PlaneMesh_2my2h")
 skeleton = NodePath("../../SUBURBS")
 surface_material_override/0 = ExtResource("4_c2vxv")
 
+[node name="GrassPatch106" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 20.6751, 0.003, 4.36331)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch107" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 20.6751, 0.003, 6.40309)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch108" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.9385, 0.003, 6.40309)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch109" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.9385, 0.003, 4.49803)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch110" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, 3.63976)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch111" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, 5.67436)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch112" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, 7.2229)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch113" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 13.5037, 0.003, 4.17424)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch114" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, 3.72396)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch115" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.5472, 0.003, 2.86569)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch116" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.5472, 0.003, 6.44883)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch117" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, 2.15584)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch118" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, 2.34195)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch119" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, 3.16176)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch120" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, 5.50687)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch121" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, 3.60181)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch122" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, 2.74355)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch123" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, 3.98308)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch124" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, 5.50687)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch125" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, 3.60181)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch126" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, 2.74355)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch127" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, 6.32668)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch128" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, 7.2229)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch129" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 20.6751, 0.003, -21.9295)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch130" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 20.6751, 0.003, -19.8897)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch131" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.9385, 0.003, -19.8897)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch132" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.9385, 0.003, -21.7948)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch133" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, -22.6531)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch134" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, -20.6185)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch135" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, -19.0699)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch136" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 13.5037, 0.003, -22.1186)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch137" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -22.5689)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch138" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.5472, 0.003, -23.4271)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch139" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.5472, 0.003, -19.844)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch140" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, -24.137)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch141" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, -23.9509)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch142" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, -23.1311)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch143" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, -20.786)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch144" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, -22.691)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch145" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, -23.5493)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch146" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, -22.3097)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch147" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, -20.786)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch148" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 27.3632, 0.003, -22.691)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch149" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, -23.5493)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch150" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 33.1259, 0.003, -19.9661)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch151" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 22.7012, 0.003, -19.0699)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch152" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 5.14498, 0.003, -3.55753)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch153" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.18476, 0.003, -3.55753)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch154" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.18476, 0.003, 0.17907)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch155" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 1.35733, 8.58317, -25.65)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch156" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.42143, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch157" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 6.45603, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch158" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.00457, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch159" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 1.03354, 8.58317, -22.2152)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch160" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 0.583264, 8.58317, -19.496)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch161" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -0.275005, 8.58317, -25.2587)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch162" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.2305, 0.003, 0.570371)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch163" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 2.93751, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch164" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.12362, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch165" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.94343, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch166" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.18324, -5.12073, -19.7347)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch167" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.38348, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch168" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.52522, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch169" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.76475, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch170" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 6.28854, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch171" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.38348, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch172" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.52522, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch173" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.10835, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch175" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.9385, 0.003, -21.7948)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch176" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 13.5037, 0.003, -22.1186)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch177" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -22.5689)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch178" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.5472, 0.003, -23.4271)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch179" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.12362, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch180" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.94343, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch181" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.18324, -5.12073, -19.7347)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch182" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.52522, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch183" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.76475, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch184" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.52522, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch185" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.10835, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch174" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.00457, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch186" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.9385, 0.003, -1.80379)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch187" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -4.59385)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch188" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -6.4989)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch189" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -9.17017)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch190" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98621, 0, -0.00841165, 0, 0.9, 0, 0.0189195, 0, 1.32767, 10.7845, 0.003, 1.99847)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch191" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 13.5037, 0.003, 0.543692)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch192" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, 0.0934138)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch193" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -2.57785)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch194" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 16.5472, 0.003, -0.764855)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch195" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, 3.72396)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch196" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 5.14498, 0.003, -3.55753)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch197" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.18476, 0.003, -3.55753)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch198" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.18476, 0.003, 0.17907)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch199" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 1.35733, 8.58317, -25.65)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch200" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.42143, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch201" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 6.45603, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch202" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.00457, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch203" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 1.03354, 8.58317, -22.2152)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch204" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -0.275005, 8.58317, -25.2587)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch205" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 7.2305, 0.003, 0.570371)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch206" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.12362, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch207" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.38348, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch208" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 6.28854, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch209" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 4.38348, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch210" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 3.12362, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch211" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.00457, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch212" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -12.7198)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch213" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -14.6248)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch214" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -17.2961)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch215" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 11.1263, 0.003, -20.0806)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch216" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.70448, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch217" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.59225, 8.58317, -31.4127)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch218" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 8.58317, -31.4127)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch219" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.1884, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch220" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch221" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.18248, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch222" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 0.0573282, -5.12073, -19.7347)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch223" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch224" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch225" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.36116, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch226" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.75974, 8.58317, -36.0747)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch227" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch228" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch229" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -1.01756, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch230" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch231" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.18248, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch232" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 0.0573282, -5.12073, -19.7347)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch233" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch234" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.36116, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch235" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch236" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -1.01756, 0.003, -16.0083)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch237" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 8.58317, -31.4127)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch238" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -12.7198)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch288" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 12.9306, 0.003, -17.1806)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch289" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.09655, 0.003, -8.92855)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch290" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, 8.09655, 0.003, -11.9148)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch291" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.96309, 0, 0.165095, 0, 0.9, 0, -0.371331, 0, 1.3174, 13.0368, 0.003, -1.40252)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch292" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.96309, 0, 0.165095, 0, 0.9, 0, -0.371331, 0, 1.3174, 12.8449, 0.003, -16.2764)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch239" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -14.6248)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch240" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 10.7845, 0.003, -17.2961)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch241" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.70448, 0.003, -5.58363)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch242" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.59225, 8.58317, -31.4127)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch243" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 8.58317, -31.4127)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch244" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch245" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch246" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.75974, 8.58317, -36.0747)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch247" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch248" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 0.003, -10.2456)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch249" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 8.58317, -31.4127)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch250" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 1.063, 3.75632, -12.7198)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch251" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 1.063, 3.75632, -14.6248)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch252" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 1.063, 3.75632, -17.2961)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch253" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 1.4048, 3.75632, -20.0806)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch254" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.70448, 3.75632, 4.13787)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch255" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -1.66988, 3.75632, 4.13787)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch256" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 12.3365, -21.6912)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch257" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.1884, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch258" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch259" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -8.10485, 12.3365, -32.1159)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch260" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.86504, 7.21276, -35.8422)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch261" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch262" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch263" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.36116, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch264" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.75974, 12.3365, -26.3532)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch265" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch266" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch267" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -1.01756, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch268" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch269" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -8.10485, 12.3365, -32.1159)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch270" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.86504, 7.21276, -35.8422)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch271" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch272" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.36116, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch273" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.60069, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch274" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -1.01756, 3.75632, -6.28683)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch275" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 12.3365, -21.6912)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch276" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 1.063, 3.75632, -12.7198)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch277" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 1.063, 3.75632, -14.6248)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch278" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(2.98627, 0, 2.13163e-13, 0, 0.9, 0, -1.42109e-14, 0, 1.3277, 1.063, 3.75632, -17.2961)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch279" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.70448, 3.75632, 4.13787)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch280" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -1.66988, 3.75632, 4.13787)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch281" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 12.3365, -21.6912)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch282" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch283" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch284" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.75974, 12.3365, -26.3532)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch285" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -3.74242, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch286" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -5.00229, 3.75632, -0.524128)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
+[node name="GrassPatch287" type="MeshInstance3D" parent="TREES"]
+transform = Transform3D(-1.30534e-07, 0, 1.3277, 0, 0.9, 0, -2.98627, 0, -5.80358e-08, -4.04371, 12.3365, -21.6912)
+mesh = SubResource("PlaneMesh_2my2h")
+skeleton = NodePath("../../SUBURBS")
+surface_material_override/0 = ExtResource("4_c2vxv")
+
 [node name="GrassPatch7" type="MeshInstance3D" parent="TREES"]
 transform = Transform3D(-4.5897e-08, 0, -1.32, 0, 0.5, 0, 1.05, 0, -5.7699e-08, -41.6238, 0.003, -5.5555)
 mesh = SubResource("PlaneMesh_2my2h")
@@ -1505,3 +2643,77 @@ transform = Transform3D(0.424057, 0, 0.905635, 0, 1, 0, -0.905635, 0, 0.424057, 
 
 [node name="light_curved7" parent="DETAILS" instance=ExtResource("72_kwfdd")]
 transform = Transform3D(1, 0, -5.96046e-08, 0, 1, 0, 5.96046e-08, 0, 1, -42.5829, 1.19209e-07, 7.93726)
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("63_wnqwq")
+
+[node name="MoneyPanelFULL" type="Panel" parent="Control"]
+unique_name_in_owner = true
+offset_left = 1361.0
+offset_top = 128.0
+offset_right = 1893.0
+offset_bottom = 276.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ch4mn")
+
+[node name="moneyIcon" type="TextureRect" parent="Control/MoneyPanelFULL"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -239.0
+offset_top = -49.0
+offset_right = -139.0
+offset_bottom = 51.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("64_3e1kj")
+expand_mode = 1
+
+[node name="Amount" type="Label" parent="Control/MoneyPanelFULL"]
+unique_name_in_owner = true
+offset_left = 135.0
+offset_top = 4.0
+offset_right = 471.0
+offset_bottom = 148.0
+theme_override_font_sizes/font_size = 54
+text = "100 000 000 "
+vertical_alignment = 1
+
+[node name="currency" type="Label" parent="Control/MoneyPanelFULL"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -61.0
+offset_top = -70.0
+offset_bottom = 74.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_font_sizes/font_size = 54
+text = "€"
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="Control"]
+offset_left = 1360.0
+offset_top = 300.0
+offset_right = 1568.0
+offset_bottom = 420.0
+text = "AddMoney(10)"
+
+[node name="Button2" type="Button" parent="Control"]
+offset_left = 1640.0
+offset_top = 304.0
+offset_right = 1848.0
+offset_bottom = 424.0
+text = "RemoveMoney(10)"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
