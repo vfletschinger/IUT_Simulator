@@ -1,5 +1,6 @@
-[gd_scene load_steps=67 format=3 uid="uid://dyo5b516nqm"]
+[gd_scene load_steps=69 format=3 uid="uid://dyo5b516nqm"]
 
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Demo.cs" id="1_hn6s7"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/CursorManager.cs" id="1_o35j5"]
 [ext_resource type="PackedScene" uid="uid://colg1y20ehf3j" path="res://30-AerialCamera/art/models/road_straight.glb" id="1_r5bg8"]
 [ext_resource type="PackedScene" uid="uid://dfiq0msc4r7qe" path="res://30-AerialCamera/art/models/driveway_long.glb" id="2_bbsxn"]
@@ -57,6 +58,7 @@
 [ext_resource type="PackedScene" uid="uid://6sp4l1lbtsg1" path="res://30-AerialCamera/art/models/small_buildingA.glb" id="60_pod4o"]
 [ext_resource type="PackedScene" uid="uid://b0jbqtmfc5rma" path="res://30-AerialCamera/art/models/skyscraperA.glb" id="61_kik83"]
 [ext_resource type="PackedScene" uid="uid://cws7onpo2bq44" path="res://30-AerialCamera/art/models/skyscraperD.glb" id="63_07t5i"]
+[ext_resource type="PackedScene" uid="uid://c5ql70bm3vhdh" path="res://30-AerialCamera/barre_2_progression.tscn" id="63_c0e4e"]
 [ext_resource type="PackedScene" uid="uid://8svyq2eie284" path="res://30-AerialCamera/art/models/skyscraperE.glb" id="65_nwk5h"]
 [ext_resource type="PackedScene" uid="uid://b8erj8d3krg1q" path="res://30-AerialCamera/art/models/skyscraperF.glb" id="66_33wi1"]
 [ext_resource type="PackedScene" uid="uid://by8nppt27osje" path="res://30-AerialCamera/art/models/light_curved.glb" id="72_kwfdd"]
@@ -87,6 +89,7 @@ size = Vector2(18, 20)
 [sub_resource type="PlaneMesh" id="PlaneMesh_2my2h"]
 
 [node name="Root" type="Node3D"]
+script = ExtResource("1_hn6s7")
 
 [node name="CursorManager" type="Node" parent="."]
 script = ExtResource("1_o35j5")
@@ -670,7 +673,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.11437, 0, -1.15553)
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -0.01437, 0, -1.95553)
 
 [node name="large_buildingB19" parent="CITY" instance=ExtResource("48_iumnv")]
-transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 21.0106, 0, -5.47774)
+transform = Transform3D(-4.36978e-08, 0.0249556, -0.999689, 1.09084e-09, 0.999689, 0.0249556, 1, 0, -4.37114e-08, 21.0106, 0, -5.47774)
 
 [node name="small_buildingD14" parent="CITY" instance=ExtResource("56_2w03y")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 8.1856, 0, -1.75553)
@@ -1419,3 +1422,6 @@ transform = Transform3D(0.424057, 0, 0.905635, 0, 1, 0, -0.905635, 0, 0.424057, 
 
 [node name="light_curved7" parent="DETAILS" instance=ExtResource("72_kwfdd")]
 transform = Transform3D(1, 0, -5.96046e-08, 0, 1, 0, 5.96046e-08, 0, 1, 0.0265899, 1.19209e-07, 7.93726)
+
+[node name="barre2progression" parent="." instance=ExtResource("63_c0e4e")]
+position = Vector2(7, 15)

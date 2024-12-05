@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5ql70bm3vhdh"]
+
+[ext_resource type="Script" path="res://ProgressBarScript.cs" id="1_stgla"]
+
+[node name="barre2progression" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="ProgressBar" type="ProgressBar" parent="Control"]
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 40.0
+value = 30.0
+script = ExtResource("1_stgla")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 44.0
+offset_right = 309.0
+offset_bottom = 67.0
+text = "Reputation"
+metadata/_edit_use_anchors_ = true
