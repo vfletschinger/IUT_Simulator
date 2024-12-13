@@ -1,0 +1,5 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bawyjovp0c71c"]
+
+[resource]
+diffuse_mode = 3
+albedo_color = Color(0.211765, 0.376471, 0.286275, 1)

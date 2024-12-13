@@ -1,0 +1,113 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8rnbuujxq4ug"]
+
+[ext_resource type="Script" path="res://30-AerialCamera/Parametres.cs" id="1_djtc7"]
+[ext_resource type="Script" path="res://30-AerialCamera/ControlParam.cs" id="2_7ft44"]
+[ext_resource type="Texture2D" uid="uid://bavi0wu3fuoab" path="res://30-AerialCamera/art/sprites/parametres.png" id="3_bu7vn"]
+
+[node name="Parametres" type="Node2D"]
+script = ExtResource("1_djtc7")
+
+[node name="Control" type="Control" parent="."]
+self_modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1926.0
+offset_bottom = 1080.0
+script = ExtResource("2_7ft44")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 211.0
+offset_top = 150.0
+offset_right = 1691.0
+offset_bottom = 956.0
+texture = ExtResource("3_bu7vn")
+
+[node name="TitreParam" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 207.0
+offset_top = 207.0
+offset_right = 1686.0
+offset_bottom = 426.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 75
+text = "Paramètres"
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="Control"]
+layout_mode = 0
+offset_left = 724.0
+offset_top = 419.0
+offset_right = 1188.0
+offset_bottom = 477.0
+theme_override_font_sizes/font_size = 35
+
+[node name="CheckButton" type="CheckButton" parent="Control"]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 0
+offset_left = 893.0
+offset_top = 517.0
+offset_right = 937.0
+offset_bottom = 541.0
+scale = Vector2(3, 3)
+theme_override_font_sizes/font_size = 1
+alignment = 1
+icon_alignment = 1
+expand_icon = true
+
+[node name="ButtonBack" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 810.0
+offset_top = 838.0
+offset_right = 1106.0
+offset_bottom = 930.0
+theme_override_font_sizes/font_size = 40
+text = "Retour"
+
+[node name="ButtonSoundMore" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 1229.0
+offset_top = 407.0
+offset_right = 1299.0
+offset_bottom = 484.0
+theme_override_font_sizes/font_size = 50
+text = "+"
+
+[node name="ButtonSoundLess" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 625.0
+offset_top = 404.0
+offset_right = 695.0
+offset_bottom = 481.0
+theme_override_font_sizes/font_size = 50
+text = "-"
+
+[node name="Musique" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 854.0
+offset_top = 340.0
+offset_right = 1052.0
+offset_bottom = 395.0
+theme_override_font_sizes/font_size = 40
+text = "Musique : "
+
+[node name="On" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 1038.0
+offset_top = 525.0
+offset_right = 1088.0
+offset_bottom = 574.0
+theme_override_font_sizes/font_size = 35
+text = "On"
+
+[node name="Off" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 826.0
+offset_top = 528.0
+offset_right = 879.0
+offset_bottom = 577.0
+theme_override_font_sizes/font_size = 35
+text = "Off"
+
+[connection signal="pressed" from="Control/ButtonBack" to="." method="_on_button_back_pressed"]
