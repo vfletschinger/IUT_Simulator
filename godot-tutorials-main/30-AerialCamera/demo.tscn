@@ -1,16 +1,19 @@
-[gd_scene load_steps=35 format=3 uid="uid://dyo5b516nqm"]
+[gd_scene load_steps=41 format=3 uid="uid://dyo5b516nqm"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/CursorManager.cs" id="1_o35j5"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Demo.cs" id="1_tp0bj"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/AerialCamera.cs" id="2_dw0ve"]
 [ext_resource type="Material" uid="uid://bawyjovp0c71c" path="res://30-AerialCamera/art/materials/grass.tres" id="4_c2vxv"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Bat_cliquable/ICTC.cs" id="9_tctqx"]
 [ext_resource type="Texture2D" uid="uid://d1xqvs4luc5tt" path="res://30-AerialCamera/art/sprites/buttonNext.png" id="21_273xj"]
 [ext_resource type="Texture2D" uid="uid://dk1lp68splrso" path="res://30-AerialCamera/art/models/least rounded/progress bar least rounded under.png" id="21_cglk3"]
 [ext_resource type="Texture2D" uid="uid://squths3pnkpi" path="res://30-AerialCamera/art/models/least rounded/progress bar least rounded over.png" id="22_r7vbt"]
 [ext_resource type="Texture2D" uid="uid://fnqfykcngogj" path="res://30-AerialCamera/art/models/most rounded/progress bar most rounded progress green.png" id="23_rqluw"]
 [ext_resource type="Texture2D" uid="uid://bpws4n3d3grbm" path="res://30-AerialCamera/art/models/medium rounded/progress bar medium rounded progress blue.png" id="24_4ml4b"]
 [ext_resource type="Texture2D" uid="uid://rqsulvge7li4" path="res://30-AerialCamera/art/models/most rounded/progress bar most rounded progress red.png" id="25_p3gw1"]
+[ext_resource type="PackedScene" uid="uid://do1a4ve8bakm0" path="res://30-AerialCamera/interface.tscn" id="27_0i37b"]
 [ext_resource type="PackedScene" uid="uid://domkyv58j75dv" path="res://30-AerialCamera/art/models/path_tilesLong.glb" id="28_boja5"]
+[ext_resource type="AudioStream" uid="uid://bofy8xn1f1wku" path="res://30-AerialCamera/son/Coc Theme.mp3" id="28_n7st3"]
 [ext_resource type="PackedScene" uid="uid://okc6qrx3d20t" path="res://30-AerialCamera/art/models/tree_large.glb" id="29_bpsvq"]
 [ext_resource type="PackedScene" uid="uid://b5s2sm6dsg4ie" path="res://30-AerialCamera/art/models/tree_small.glb" id="30_gd5yh"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Bat_cliquable/CGBIGAREA.cs" id="45_3jlhn"]
@@ -44,6 +47,15 @@ adjustment_enabled = true
 adjustment_brightness = 1.05
 adjustment_contrast = 1.1
 adjustment_saturation = 1.25
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_61vgl"]
+size = Vector3(3.39386, 1.43884, 4.25317)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2601x"]
+size = Vector3(1.14841, 1.97578, 2.1782)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_blm3q"]
+size = Vector3(1.66864, 5.97227, 2.34656)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_twigo"]
 size = Vector3(3.02272, 2.43051, 1.47656)
@@ -292,10 +304,10 @@ transform = Transform3D(1.31134e-07, 0, -1, 0, 0.92, 0, 1, 0, 1.31134e-07, 0.925
 transform = Transform3D(1.31134e-07, 0, -1, 0, 0.92, 0, 1, 0, 1.31134e-07, 0.9259, 0.483208, 0.47094)
 
 [node name="large_buildingF14" parent="CITY/CENTRAL" instance=ExtResource("53_ocx3u")]
-transform = Transform3D(1.31134e-07, 0, -1, 0, 0.92, 0, 1, 0, 1.31134e-07, -3.3067, 0, 0.47094)
+transform = Transform3D(1.31134e-07, 0, -1, 0, 0.92, 0, 1, 0, 1.31134e-07, -3.3067, 0, 0.307651)
 
 [node name="large_buildingF15" parent="CITY/CENTRAL" instance=ExtResource("53_ocx3u")]
-transform = Transform3D(1.31134e-07, 0, -1, 0, 0.92, 0, 1, 0, 1.31134e-07, -3.3067, 0.483208, 0.47094)
+transform = Transform3D(1.31134e-07, 0, -1, 0, 0.92, 0, 1, 0, 1.31134e-07, -3.3067, 0.483208, 0.319812)
 
 [node name="large_buildingB19" parent="CITY/CENTRAL" instance=ExtResource("48_iumnv")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -0.371624, 0, -0.82844)
@@ -322,8 +334,19 @@ transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -0.370
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -2.6686, 0, -2.98434)
 
 [node name="Area3D" type="Area3D" parent="CITY/CENTRAL"]
+script = ExtResource("9_tctqx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CITY/CENTRAL/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.545, 1.03383, -1.29706)
+shape = SubResource("BoxShape3D_61vgl")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="CITY/CENTRAL/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.20777, 0.791292, 0.465864)
+shape = SubResource("BoxShape3D_2601x")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="CITY/CENTRAL/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.571369, -1.30006, 0.449036)
+shape = SubResource("BoxShape3D_blm3q")
 
 [node name="GC" parent="CITY" instance=ExtResource("47_y6h03")]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 15.7222, 0, -1.4479)
@@ -526,6 +549,14 @@ theme_override_colors/font_color = Color(0.133333, 0, 0, 1)
 theme_override_font_sizes/font_size = 25
 text = "Taux de réussite : "
 
+[node name="Interface" parent="." instance=ExtResource("27_0i37b")]
+
+[node name="Son" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("28_n7st3")
+autoplay = true
+parameters/looping = true
+
+[connection signal="input_event" from="CITY/CENTRAL/Area3D" to="CITY/CENTRAL/Area3D" method="_on_input_event"]
 [connection signal="input_event" from="CITY/GC/Area3D" to="CITY/GC/Area3D" method="_on_input_event"]
 [connection signal="input_event" from="CITY/INFORMATIQUE/Area3D" to="CITY/INFORMATIQUE/Area3D" method="_on_input_event"]
 [connection signal="input_event" from="CITY/TC/Area3D" to="CITY/TC/Area3D" method="_on_input_event"]

@@ -1,8 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://c8rnbuujxq4ug"]
+[gd_scene load_steps=3 format=3 uid="uid://c8rnbuujxq4ug"]
 
-[ext_resource type="Script" path="res://30-AerialCamera/Parametres.cs" id="1_djtc7"]
-[ext_resource type="Script" path="res://30-AerialCamera/ControlParam.cs" id="2_7ft44"]
-[ext_resource type="Texture2D" uid="uid://bavi0wu3fuoab" path="res://30-AerialCamera/art/sprites/parametres.png" id="3_bu7vn"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Parametres.cs" id="1_djtc7"]
+[ext_resource type="Texture2D" uid="uid://knlxo02nv7vd" path="res://30-AerialCamera/art/sprites/fondParam.png" id="3_uexn5"]
 
 [node name="Parametres" type="Node2D"]
 script = ExtResource("1_djtc7")
@@ -14,15 +13,14 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 1926.0
 offset_bottom = 1080.0
-script = ExtResource("2_7ft44")
 
 [node name="TextureRect" type="TextureRect" parent="Control"]
 layout_mode = 0
 offset_left = 211.0
 offset_top = 150.0
-offset_right = 1691.0
-offset_bottom = 956.0
-texture = ExtResource("3_bu7vn")
+offset_right = 1692.0
+offset_bottom = 955.0
+texture = ExtResource("3_uexn5")
 
 [node name="TitreParam" type="Label" parent="Control"]
 layout_mode = 0
@@ -42,6 +40,7 @@ offset_top = 419.0
 offset_right = 1188.0
 offset_bottom = 477.0
 theme_override_font_sizes/font_size = 35
+value = 50.0
 
 [node name="CheckButton" type="CheckButton" parent="Control"]
 custom_minimum_size = Vector2(10, 10)
@@ -52,6 +51,7 @@ offset_right = 937.0
 offset_bottom = 541.0
 scale = Vector2(3, 3)
 theme_override_font_sizes/font_size = 1
+button_pressed = true
 alignment = 1
 icon_alignment = 1
 expand_icon = true
@@ -111,3 +111,5 @@ theme_override_font_sizes/font_size = 35
 text = "Off"
 
 [connection signal="pressed" from="Control/ButtonBack" to="." method="_on_button_back_pressed"]
+[connection signal="pressed" from="Control/ButtonSoundMore" to="." method="_on_button_sound_more_pressed"]
+[connection signal="pressed" from="Control/ButtonSoundLess" to="." method="_on_button_sound_less_pressed"]

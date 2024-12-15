@@ -4,10 +4,32 @@ using System;
 public partial class CGBIGAREA : Area3D
 {
 
+    private Label _label1;
+    private Label _label2;
+    private Label _label3;
+    private Label _label4;
+    private Label rep;
+	private Label etat;
+	private Label taux;
+
+    private Label eleves;
+    private Label enseignants;
+
+    public Global global;
+
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
-		 
+        _label1 = GetNode<Label>("../../../Interface/Panel/Titre");
+        _label2 = GetNode<Label>("../../../Interface/Panel/Texte1");
+		_label3 = GetNode<Label>("../../../Interface/Panel/Texte2");
+        _label4 = GetNode<Label>("../../../Interface/Panel/Texte3");
+        rep = GetNode<Label>("../../../Interface/Panel/Rep");
+		etat = GetNode<Label>("../../../Interface/Panel/Etat");
+		taux = GetNode<Label>("../../../Interface/Panel/Taux");
+        eleves = GetNode<Label>("../../../Interface/Panel/Eleves");
+        enseignants = GetNode<Label>("../../../Interface/Panel/Enseignants");
+        global = (Global)GetNode("/root/Global");
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -21,27 +43,33 @@ public partial class CGBIGAREA : Area3D
         if (@event is InputEventMouseButton mouseEvent && mouseEvent.Pressed)
         {
             if (mouseEvent.ButtonIndex == MouseButton.Left)
-            {
-            
-                Global global = (Global)GetNode("/root/Global");
-
-                // Récupérer un Label par son nom
-                var label1 = global.GetLabel("Titre");
-            
-			
-                if (label1 != null)
-                {
-                    label1.Text = "Bâtiment Génie Civil !";
+            { 
+                _label1.Text = "Bâtiment Génie Civil !";
+                _label2.Text = "1) Réputation des GC :";
+                _label3.Text = "2) État général du bâtiment GC :";
+                _label4.Text = "3) Taux de réussite des GC :";
+                rep.Text = global.reputation[1].ToString();
+                etat.Text = global.etat_general[1].ToString();
+                taux.Text = global.taux_reussite[1].ToString();
+                eleves.Text = "Nombre d'élèves : " + global.eleves[1].ToString();
+                enseignants.Text = "Nombre d'enseignants : " + global.enseignants[1].ToString();
+                Button btn = GetNode<Button>("../../../Interface/Button");
+                if (btn != null){
+                    btn.Text = "Renvoyer du personnel";
                 }
-
-                var label2 = global.GetLabel("Texte1");
-                if (label2 != null)
-                {
-                    label2.Text = "Réputation des Génies Civils :";
+                Button btn2 = GetNode<Button>("../../../Interface/Button2");
+                if (btn2 != null){
+                    btn2.Text = "Engager du personnel";
+                }
+                Button btn3 = GetNode<Button>("../../../Interface/Button3");
+                if (btn3 != null){
+                    btn3.Text = "Visite d'une infrastructure pour un TP";
+                }
+                Button btn4 = GetNode<Button>("../../../Interface/Button4");
+                if (btn4 != null){
+                    btn4.Text = "Réparer le bâtiment";
                 }
             }
         }
     }
-
-    
 }

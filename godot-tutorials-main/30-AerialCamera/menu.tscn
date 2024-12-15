@@ -15,10 +15,8 @@ script = ExtResource("3_6pohb")
 [node name="Control" type="Control" parent="."]
 layout_mode = 3
 anchors_preset = 0
-offset_left = 4.0
-offset_top = -5.0
-offset_right = 1925.0
-offset_bottom = 1083.0
+offset_right = 1921.0
+offset_bottom = 1088.0
 theme = SubResource("Theme_y5373")
 
 [node name="TextureRect" type="TextureRect" parent="Control"]
@@ -37,7 +35,7 @@ offset_right = 1686.0
 offset_bottom = 426.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 75
-text = "Le plus beau des directeurs
+text = "Le meilleur des directeurs
 en pause cafe"
 horizontal_alignment = 1
 

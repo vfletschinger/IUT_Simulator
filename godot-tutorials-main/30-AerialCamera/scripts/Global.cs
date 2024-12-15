@@ -9,6 +9,13 @@ public partial class Global : Node
     private Node menuInstance;
     private Node paramInstance;
 
+    public int[] eleves = {98,103,101,112,90};
+    public int[] enseignants = {30,25,23,35,28};
+    public int[] reputation = {45,60,48,73,51};
+    public int[] etat_general = {30,40,32,42,48};
+    public int[] taux_reussite = {70,66,62,79,75};
+    public int gain = 0;
+
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
@@ -21,23 +28,6 @@ public partial class Global : Node
 	public override void _Process(double delta)
 	{
 	}
-	
-	//Faire un tableau global pour stocker les labels et y accéder de partout facilement
-	public Dictionary<string, Label> Labels { get; private set; } = new Dictionary<string, Label>();
-
-    public void AddLabel(string key, Label label)
-    {
-        if (!Labels.ContainsKey(key))
-        {
-            Labels[key] = label;
-        }
-    }
-
-    public Label GetLabel(string key)
-    {
-        return Labels.ContainsKey(key) ? Labels[key] : null;
-    }
-
 
     public void ShowMenu()
     {
