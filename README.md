@@ -8,8 +8,6 @@ Les enjeux du projet incluent la conception d’un jeu à la fois amusant et ins
 ## Description
 Pour représenter le travail du directeur de l'IUT, nous avons décidé de développer une application de gestion qui simule le travail quotidien du directeur (gestion des ressources, des bâtiments, des étudiants et enseignants) où le joueur a pour objectif d'effectuer les meilleures décisions en fonction de l'argent qui est à sa disposition. Le jeu se déroule en 15 tours avec 5 niveaux de difficulté croissants (on commence par gérer un seul bâtiment, puis deux, ...) : on a donc 3 tours par niveau.
 
-L'objectif pour vous, joueurs, est de comprendre les enjeux de la gestion d'un IUT, comprendre certains choix menés par le directeur en fonction des ressources dont il dispose et comprendre l'intérêt de la recherche et de l'innovation tout en passant un bon moment sur un jeu ludique :smiley:.
-
 ## Capture d'écran
 Voici une capture d'écran pour vous donner un aperçu :
 
