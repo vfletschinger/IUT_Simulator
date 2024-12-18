@@ -65,7 +65,7 @@ public partial class Demo : Node3D
 					var area = building.GetNode<Area3D>("Area3D");
 					if (area != null)
 					{
-						GD.Print("Area3D FOUND for building: " + building.Name + " , Cliquable : " + levelBuildings[niveau].Contains(building.Name).ToString()) ;
+						GD.Print("Area3D FOUND for building: " + building.Name + " , Cliquable : " + levelBuildings[niveau].Contains(building.Name).ToString());
 						area.SetBlockSignals(!levelBuildings[niveau].Contains(building.Name));
 					}
 					else
@@ -83,7 +83,18 @@ public partial class Demo : Node3D
 	
 
 	public void _on_next_tour_pressed()
-	{
+	{	
+		Global global = (Global)GetNode("/root/Global");
+		int currentNV = niveau; 
+		if (tour == 15){
+			GD.Print("Niveau 16 !");
+			global.showInformationEnd();
+		}
 		NextLevel();
+		if (currentNV != niveau){
+        	global.showInformationNiveau(); 
+		}
+		global.setNiveau(niveau);
+		global.diminueEtatGeneral();
 	}
 }

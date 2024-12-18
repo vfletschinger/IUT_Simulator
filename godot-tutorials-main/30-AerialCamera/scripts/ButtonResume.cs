@@ -17,6 +17,11 @@ public partial class ButtonResume : Node2D
 
 	private void _on_button_start_pressed(){
 		Global global = (Global)GetNode("/root/Global");
-        global.HideMenu(); // Supprime le menus
+        global.HideMenu(); 
+	}
+
+	private void _on_bouton_start_explication_pressed(){
+		Global global = (Global)GetNode("/root/Global");
+        global.showExplication1(); 
 	}
 }

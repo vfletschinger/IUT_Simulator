@@ -34,4 +34,8 @@ public partial class SceneDentree : Node2D
         global.ShowParam();
 	}
     
+    private void _on_bouton_start_explication_pressed(){
+		Global global = (Global)GetNode("/root/Global");
+        global.showExplication1(); 
+	}
 }

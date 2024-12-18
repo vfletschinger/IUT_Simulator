@@ -18,6 +18,5 @@ public partial class ButtonSettings : Button
 	private void _on_pressed(){
 		Global global = (Global)GetNode("/root/Global");
         global.ShowParam();
-        global.HideMenu(); 
 	}
 }

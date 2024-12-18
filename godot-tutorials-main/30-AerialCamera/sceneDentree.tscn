@@ -19,7 +19,8 @@ theme = SubResource("Theme_pj8gt")
 
 [node name="TextureRect" type="TextureRect" parent="Control"]
 layout_mode = 0
-offset_right = 1919.0
+offset_left = 1.0
+offset_right = 1920.0
 offset_bottom = 1079.0
 texture = ExtResource("1_ijy6i")
 
@@ -52,11 +53,11 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Parametres"
 
-[node name="ButtonCopyright" type="Button" parent="Control/VBoxContainer"]
+[node name="ButtonExplication" type="Button" parent="Control/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
-text = "Mentions legales
-"
+text = "Comment jouer"
 
 [connection signal="pressed" from="Control/VBoxContainer/ButtonStart" to="." method="_on_button_start_pressed"]
 [connection signal="pressed" from="Control/VBoxContainer/ButtonSettings" to="." method="_on_button_param_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/ButtonExplication" to="." method="_on_bouton_start_explication_pressed"]

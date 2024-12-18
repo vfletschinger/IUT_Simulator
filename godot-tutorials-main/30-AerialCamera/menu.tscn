@@ -58,11 +58,10 @@ theme_override_font_sizes/font_size = 40
 text = "Parametres"
 script = ExtResource("4_22hv5")
 
-[node name="ButtonCopyright" type="Button" parent="Control/VBoxContainer"]
+[node name="ButtonExplication" type="Button" parent="Control/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
-text = "Mentions legales
-"
+text = "Comment jouer"
 
 [node name="ButtonQuit" type="Button" parent="Control/VBoxContainer"]
 layout_mode = 2
@@ -72,4 +71,5 @@ script = ExtResource("4_1q1ra")
 
 [connection signal="pressed" from="Control/VBoxContainer/ButtonStart" to="." method="_on_button_start_pressed"]
 [connection signal="pressed" from="Control/VBoxContainer/ButtonSettings" to="Control/VBoxContainer/ButtonSettings" method="_on_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/ButtonExplication" to="." method="_on_bouton_start_explication_pressed"]
 [connection signal="pressed" from="Control/VBoxContainer/ButtonQuit" to="Control/VBoxContainer/ButtonQuit" method="_on_pressed"]
