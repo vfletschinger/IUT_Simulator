@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bavi0wu3fuoab"
-path="res://.godot/imported/parametres.png-943d0d33e79738e85753cc93b1fcbf61.ctex"
+uid="uid://cf05iot7qsvww"
+path="res://.godot/imported/hand_point_green-removeedBG.png-072800fefb7301182e4873172536f21a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://30-AerialCamera/art/sprites/parametres.png"
-dest_files=["res://.godot/imported/parametres.png-943d0d33e79738e85753cc93b1fcbf61.ctex"]
+source_file="res://30-AerialCamera/art/sprites/hand_point_green-removeedBG.png"
+dest_files=["res://.godot/imported/hand_point_green-removeedBG.png-072800fefb7301182e4873172536f21a.ctex"]
 
 [params]
 

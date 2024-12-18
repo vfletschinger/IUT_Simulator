@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://dyyo5lbys5hiy"]
 
 [ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="1_142xk"]
-[ext_resource type="Texture2D" uid="uid://blws6mryeg0oa" path="res://30-AerialCamera/art/sprites/Robert.jpg" id="2_xkjx0"]
+[ext_resource type="Texture2D" uid="uid://qvlvpqqknd6e" path="res://30-AerialCamera/art/sprites/Robert.jpg" id="2_xkjx0"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonResume.cs" id="3_6pohb"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonQuit.cs" id="4_1q1ra"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonSettings.cs" id="4_22hv5"]

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Parametres.cs" id="1_djtc7"]
 [ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="2_0x0vs"]
-[ext_resource type="Texture2D" uid="uid://knlxo02nv7vd" path="res://30-AerialCamera/art/sprites/fondParam.png" id="3_uexn5"]
+[ext_resource type="Texture2D" uid="uid://d2isk87tdmlra" path="res://30-AerialCamera/art/sprites/fondParam.png" id="3_uexn5"]
 
 [sub_resource type="Theme" id="Theme_rvl02"]
 default_font = ExtResource("2_0x0vs")

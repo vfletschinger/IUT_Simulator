@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Interface.cs" id="1_sqivh"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Control.cs" id="2_5s87n"]
-[ext_resource type="Texture2D" uid="uid://ft0ddsua2qg3" path="res://30-AerialCamera/art/sprites/money-stack.svg" id="3_o3ep2"]
+[ext_resource type="Texture2D" uid="uid://6ek57qax5in5" path="res://30-AerialCamera/art/sprites/money-stack.svg" id="3_o3ep2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aehmn"]
 bg_color = Color(1, 0, 0, 0.996078)

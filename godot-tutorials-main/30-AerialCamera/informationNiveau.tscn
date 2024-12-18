@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://i5rhndw7jg4e"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/InformationNiveau.cs" id="1_cfq30"]
-[ext_resource type="Texture2D" uid="uid://knlxo02nv7vd" path="res://30-AerialCamera/art/sprites/fondParam.png" id="1_i8xls"]
+[ext_resource type="Texture2D" uid="uid://d2isk87tdmlra" path="res://30-AerialCamera/art/sprites/fondParam.png" id="1_i8xls"]
 [ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="2_x0hqv"]
 
 [sub_resource type="Theme" id="Theme_wk1dl"]

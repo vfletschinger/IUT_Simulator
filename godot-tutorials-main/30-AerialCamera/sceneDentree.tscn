@@ -2,7 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="1_3rwip"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/SceneDentree.cs" id="1_dmmb0"]
-[ext_resource type="Texture2D" uid="uid://blws6mryeg0oa" path="res://30-AerialCamera/art/sprites/Robert.jpg" id="1_ijy6i"]
+[ext_resource type="Texture2D" uid="uid://qvlvpqqknd6e" path="res://30-AerialCamera/art/sprites/Robert.jpg" id="1_ijy6i"]
 
 [sub_resource type="Theme" id="Theme_pj8gt"]
 default_font = ExtResource("1_3rwip")

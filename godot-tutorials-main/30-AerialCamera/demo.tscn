@@ -5,7 +5,7 @@
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/AerialCamera.cs" id="2_dw0ve"]
 [ext_resource type="Material" uid="uid://bawyjovp0c71c" path="res://30-AerialCamera/art/materials/grass.tres" id="4_c2vxv"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Bat_cliquable/ICTC.cs" id="9_tctqx"]
-[ext_resource type="Texture2D" uid="uid://d1xqvs4luc5tt" path="res://30-AerialCamera/art/sprites/buttonNext.png" id="21_273xj"]
+[ext_resource type="Texture2D" uid="uid://b42a0fbuq1hsd" path="res://30-AerialCamera/art/sprites/buttonNext.png" id="21_273xj"]
 [ext_resource type="Texture2D" uid="uid://dk1lp68splrso" path="res://30-AerialCamera/art/models/least rounded/progress bar least rounded under.png" id="21_cglk3"]
 [ext_resource type="Texture2D" uid="uid://squths3pnkpi" path="res://30-AerialCamera/art/models/least rounded/progress bar least rounded over.png" id="22_r7vbt"]
 [ext_resource type="Texture2D" uid="uid://fnqfykcngogj" path="res://30-AerialCamera/art/models/most rounded/progress bar most rounded progress green.png" id="23_rqluw"]
@@ -26,7 +26,7 @@
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Bat_cliquable/CHIMIEAREA.cs" id="51_vldet"]
 [ext_resource type="PackedScene" uid="uid://bhvkcil401dgg" path="res://30-AerialCamera/art/models/large_buildingF.glb" id="53_ocx3u"]
 [ext_resource type="PackedScene" uid="uid://m8vu15e1x3vd" path="res://30-AerialCamera/art/models/small_buildingD.glb" id="56_2w03y"]
-[ext_resource type="Texture2D" uid="uid://uydthk6amsxa" path="res://30-AerialCamera/art/sprites/buttonMenu.png" id="62_xjm7m"]
+[ext_resource type="Texture2D" uid="uid://v0tnlba6s4g6" path="res://30-AerialCamera/art/sprites/buttonMenu.png" id="62_xjm7m"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonMenu.cs" id="63_ucyhl"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_03tw6"]
@@ -55,7 +55,7 @@ size = Vector3(3.39386, 1.43884, 4.25317)
 size = Vector3(1.14841, 1.97578, 2.1782)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_blm3q"]
-size = Vector3(1.66864, 5.97227, 2.34656)
+size = Vector3(1.66864, 2.4728, 2.34656)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_twigo"]
 size = Vector3(3.02272, 2.43051, 1.47656)
@@ -346,7 +346,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.20777, 0.791292, 0.465864)
 shape = SubResource("BoxShape3D_2601x")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="CITY/CENTRAL/Area3D"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.571369, -1.30006, 0.449036)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.571369, 0.162416, 0.449036)
 shape = SubResource("BoxShape3D_blm3q")
 
 [node name="GC" parent="CITY" instance=ExtResource("47_y6h03")]
@@ -561,8 +561,16 @@ parameters/looping = true
 [connection signal="mouse_entered" from="CITY/CENTRAL/Area3D" to="CITY/CENTRAL/Area3D" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="CITY/CENTRAL/Area3D" to="CITY/CENTRAL/Area3D" method="_on_mouse_exited"]
 [connection signal="input_event" from="CITY/GC/Area3D" to="CITY/GC/Area3D" method="_on_input_event"]
+[connection signal="mouse_entered" from="CITY/GC/Area3D" to="CITY/GC/Area3D" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CITY/GC/Area3D" to="CITY/GC/Area3D" method="_on_mouse_exited"]
 [connection signal="input_event" from="CITY/INFORMATIQUE/Area3D" to="CITY/INFORMATIQUE/Area3D" method="_on_input_event"]
+[connection signal="mouse_entered" from="CITY/INFORMATIQUE/Area3D" to="CITY/INFORMATIQUE/Area3D" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CITY/INFORMATIQUE/Area3D" to="CITY/INFORMATIQUE/Area3D" method="_on_mouse_exited"]
 [connection signal="input_event" from="CITY/TC/Area3D" to="CITY/TC/Area3D" method="_on_input_event"]
+[connection signal="mouse_entered" from="CITY/TC/Area3D" to="CITY/TC/Area3D" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CITY/TC/Area3D" to="CITY/TC/Area3D" method="_on_mouse_exited"]
 [connection signal="input_event" from="CITY/CHIMIE/Area3D" to="CITY/CHIMIE/Area3D" method="_on_input_event"]
+[connection signal="mouse_entered" from="CITY/CHIMIE/Area3D" to="CITY/CHIMIE/Area3D" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CITY/CHIMIE/Area3D" to="CITY/CHIMIE/Area3D" method="_on_mouse_exited"]
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
 [connection signal="pressed" from="ControlTour/NextTour" to="." method="_on_next_tour_pressed"]
