@@ -51,4 +51,4 @@ Pour lancer le projet, utilisez la commande suivante :
 - Victor HATT
 
 ## Licence
-Ce projet est sous licence MIT. Consultez le fichier [LICENSE](src/projet30_camra/godot-tutorials-main/LICENSE) pour plus d'informations.
+Ce projet est sous licence MIT. Consultez le fichier [LICENSE](src/LICENSE) pour plus d'informations.
