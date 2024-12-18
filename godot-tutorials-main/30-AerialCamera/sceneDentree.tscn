@@ -58,6 +58,13 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Comment jouer"
 
+[node name="ButtonLicence" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "A propos
+"
+
 [connection signal="pressed" from="Control/VBoxContainer/ButtonStart" to="." method="_on_button_start_pressed"]
 [connection signal="pressed" from="Control/VBoxContainer/ButtonSettings" to="." method="_on_button_param_pressed"]
 [connection signal="pressed" from="Control/VBoxContainer/ButtonExplication" to="." method="_on_bouton_start_explication_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/ButtonLicence" to="." method="_on_button_licence_pressed"]

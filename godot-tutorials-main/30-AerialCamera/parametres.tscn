@@ -2,10 +2,18 @@
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Parametres.cs" id="1_djtc7"]
 [ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="2_0x0vs"]
-[ext_resource type="Texture2D" uid="uid://d2isk87tdmlra" path="res://30-AerialCamera/art/sprites/fondParam.png" id="3_uexn5"]
 
 [sub_resource type="Theme" id="Theme_rvl02"]
 default_font = ExtResource("2_0x0vs")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_efcb6"]
+bg_color = Color(7.58059e-07, 0.288151, 0.256385, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.568627, 0.2, 0.8, 1)
+shadow_size = 50
 
 [node name="Parametres" type="Node2D"]
 script = ExtResource("1_djtc7")
@@ -19,40 +27,45 @@ offset_right = 1926.0
 offset_bottom = 1080.0
 theme = SubResource("Theme_rvl02")
 
-[node name="TextureRect" type="TextureRect" parent="Control"]
-layout_mode = 0
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_left = 211.0
 offset_top = 150.0
-offset_right = 1692.0
-offset_bottom = 955.0
-texture = ExtResource("3_uexn5")
+offset_right = -242.0
+offset_bottom = -121.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_efcb6")
 
-[node name="TitreParam" type="Label" parent="Control"]
+[node name="TitreParam" type="Label" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 207.0
-offset_top = 207.0
-offset_right = 1686.0
-offset_bottom = 426.0
+offset_left = -4.0
+offset_top = 57.0
+offset_right = 1475.0
+offset_bottom = 276.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 75
 text = "Parametres"
 horizontal_alignment = 1
 
-[node name="ProgressBar" type="ProgressBar" parent="Control"]
+[node name="ProgressBar" type="ProgressBar" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 724.0
-offset_top = 419.0
-offset_right = 1188.0
-offset_bottom = 477.0
+offset_left = 513.0
+offset_top = 269.0
+offset_right = 977.0
+offset_bottom = 327.0
 theme_override_font_sizes/font_size = 35
 
-[node name="CheckButton" type="CheckButton" parent="Control"]
+[node name="CheckButton" type="CheckButton" parent="Control/Panel"]
 custom_minimum_size = Vector2(10, 10)
 layout_mode = 0
-offset_left = 893.0
-offset_top = 517.0
-offset_right = 937.0
-offset_bottom = 541.0
+offset_left = 682.0
+offset_top = 367.0
+offset_right = 726.0
+offset_bottom = 391.0
 scale = Vector2(3, 3)
 theme_override_font_sizes/font_size = 1
 button_pressed = true
@@ -60,60 +73,60 @@ alignment = 1
 icon_alignment = 1
 expand_icon = true
 
-[node name="ButtonBack" type="Button" parent="Control"]
+[node name="ButtonBack" type="Button" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 810.0
-offset_top = 838.0
-offset_right = 1106.0
-offset_bottom = 930.0
+offset_left = 599.0
+offset_top = 688.0
+offset_right = 895.0
+offset_bottom = 780.0
 theme_override_font_sizes/font_size = 40
 text = "Retour"
 
-[node name="ButtonSoundMore" type="Button" parent="Control"]
+[node name="ButtonSoundMore" type="Button" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 1229.0
-offset_top = 407.0
-offset_right = 1299.0
-offset_bottom = 484.0
+offset_left = 1018.0
+offset_top = 257.0
+offset_right = 1088.0
+offset_bottom = 334.0
 theme_override_font_sizes/font_size = 50
 text = "+"
 
-[node name="ButtonSoundLess" type="Button" parent="Control"]
+[node name="ButtonSoundLess" type="Button" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 625.0
-offset_top = 404.0
-offset_right = 695.0
-offset_bottom = 481.0
+offset_left = 414.0
+offset_top = 254.0
+offset_right = 484.0
+offset_bottom = 331.0
 theme_override_font_sizes/font_size = 50
 text = "-"
 
-[node name="Musique" type="Label" parent="Control"]
+[node name="Musique" type="Label" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 854.0
-offset_top = 340.0
-offset_right = 1052.0
-offset_bottom = 395.0
+offset_left = 643.0
+offset_top = 190.0
+offset_right = 852.0
+offset_bottom = 245.0
 theme_override_font_sizes/font_size = 40
 text = "Musique : "
 
-[node name="On" type="Label" parent="Control"]
+[node name="On" type="Label" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 1038.0
-offset_top = 525.0
-offset_right = 1088.0
-offset_bottom = 574.0
+offset_left = 827.0
+offset_top = 375.0
+offset_right = 877.0
+offset_bottom = 424.0
 theme_override_font_sizes/font_size = 35
 text = "On"
 
-[node name="Off" type="Label" parent="Control"]
+[node name="Off" type="Label" parent="Control/Panel"]
 layout_mode = 0
-offset_left = 826.0
-offset_top = 528.0
-offset_right = 879.0
-offset_bottom = 577.0
+offset_left = 615.0
+offset_top = 378.0
+offset_right = 678.0
+offset_bottom = 427.0
 theme_override_font_sizes/font_size = 35
 text = "Off"
 
-[connection signal="pressed" from="Control/ButtonBack" to="." method="_on_button_back_pressed"]
-[connection signal="pressed" from="Control/ButtonSoundMore" to="." method="_on_button_sound_more_pressed"]
-[connection signal="pressed" from="Control/ButtonSoundLess" to="." method="_on_button_sound_less_pressed"]
+[connection signal="pressed" from="Control/Panel/ButtonBack" to="." method="_on_button_back_pressed"]
+[connection signal="pressed" from="Control/Panel/ButtonSoundMore" to="." method="_on_button_sound_more_pressed"]
+[connection signal="pressed" from="Control/Panel/ButtonSoundLess" to="." method="_on_button_sound_less_pressed"]

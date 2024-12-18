@@ -11,6 +11,7 @@ public partial class Global : Node
     private PackedScene explication1ScenePacked; 
     private PackedScene explication2ScenePacked; 
     private PackedScene explication3ScenePacked; 
+    private PackedScene licenceScenePacked;
     private Node menuInstance;
     private Node paramInstance;
     private Node infoInstance; 
@@ -18,6 +19,7 @@ public partial class Global : Node
     private Node explication1Instance;
     private Node explication2Instance;
     private Node explication3Instance;
+    private Node licenceInstance;
 
     public int[] eleves = {98,103,101,112,90};
     public int[] enseignants = {30,25,23,35,28};
@@ -40,6 +42,7 @@ public partial class Global : Node
         explication1ScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/explication1.tscn");
         explication2ScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/explication2.tscn");
         explication3ScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/explication3.tscn");
+        licenceScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/licence.tscn");
         sonValue = 100;
 
 	}
@@ -113,6 +116,15 @@ public partial class Global : Node
         }
     }
 
+    public void showLicence()
+    {
+        if (licenceInstance == null)
+        {
+            licenceInstance = licenceScenePacked.Instantiate();
+            GetTree().Root.AddChild(licenceInstance);
+        }
+    }
+
 
 
 
@@ -180,6 +192,15 @@ public partial class Global : Node
         }
     }
 
+
+    public void HideLicence()
+    {
+        if (licenceInstance != null)
+        {
+            licenceInstance.QueueFree();
+            licenceInstance = null;
+        }
+    }
 
 
 
