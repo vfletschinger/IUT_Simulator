@@ -1,0 +1,92 @@
+[gd_scene load_steps=6 format=3 uid="uid://dox7lsihv3w2r"]
+
+[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_jllrb"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Explication2.cs" id="1_w03dq"]
+[ext_resource type="Texture2D" uid="uid://d2isk87tdmlra" path="res://30-AerialCamera/art/sprites/fondParam.png" id="2_ytcdd"]
+
+[sub_resource type="Theme" id="Theme_0133v"]
+default_font = ExtResource("1_jllrb")
+
+[sub_resource type="Theme" id="Theme_vg3iq"]
+
+[node name="Explication2" type="Node2D"]
+script = ExtResource("1_w03dq")
+
+[node name="Control" type="Control" parent="."]
+self_modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1926.0
+offset_bottom = 1080.0
+theme = SubResource("Theme_0133v")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 211.0
+offset_top = 150.0
+offset_right = 1692.0
+offset_bottom = 955.0
+theme = SubResource("Theme_vg3iq")
+texture = ExtResource("2_ytcdd")
+
+[node name="TitrePart2" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 207.0
+offset_top = 186.0
+offset_right = 1686.0
+offset_bottom = 405.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 70
+text = "Comment jouer ?
+Part.2"
+horizontal_alignment = 1
+
+[node name="ButtonGoExplication3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 1565.0
+offset_top = 844.0
+offset_right = 1637.0
+offset_bottom = 908.0
+theme_override_font_sizes/font_size = 45
+text = ">"
+
+[node name="ButtonSkipExplication" type="Button" parent="Control"]
+offset_left = 890.0
+offset_top = 844.0
+offset_right = 1015.0
+offset_bottom = 915.0
+theme_override_font_sizes/font_size = 25
+text = "Skip"
+
+[node name="ButtonBackExplication1" type="Button" parent="Control"]
+offset_left = 262.0
+offset_top = 844.0
+offset_right = 337.0
+offset_bottom = 908.0
+theme_override_font_sizes/font_size = 45
+text = "<"
+
+[node name="Paragraphe" type="Label" parent="Control"]
+offset_left = 279.0
+offset_top = 431.0
+offset_right = 1638.0
+offset_bottom = 718.0
+theme_override_font_sizes/font_size = 20
+text = "Votre principal ennemi dans ce jeu : L'ARGENT !  
+Mais ne vous inquietez pas, l'Etat, la region et la ville vous versent une subvention mensuelle pour subvenir aux besoins de votre IUT.  
+Cependant, si vos depenses deviennent trop importantes, vous avez la possibilite de licencier des professeurs pour reduire vos couts 
+totaux.  
+
+Certaines de vos ressources seront debitees automatiquement a chaque fin de tour et comprennent :  
+- Argent : Salaire des professeurs, factures d'electricite et de gaz, ainsi que les impots.  
+- Etat general : Les eleves ne sont pas toujours exemplaires et peuvent endommager le materiel. Vous perdez ainsi 5% d'etat 
+general par batiment a chaque tour.  
+
+Prenez garde a bien equilibrer vos ressources pour eviter la faillite tout en maintenant un environnement propice a la reussite de 
+votre IUT !
+"
+
+[connection signal="pressed" from="Control/ButtonGoExplication3" to="." method="_on_button_next_explication_pressed"]
+[connection signal="pressed" from="Control/ButtonSkipExplication" to="." method="_on_button_skip_pressed"]
+[connection signal="pressed" from="Control/ButtonBackExplication1" to="." method="_on_button_back_explication_pressed"]

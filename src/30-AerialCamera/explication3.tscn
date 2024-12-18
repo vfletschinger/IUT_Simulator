@@ -1,0 +1,113 @@
+[gd_scene load_steps=10 format=3 uid="uid://drmpebte0v52a"]
+
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Explication3.cs" id="1_5t2l3"]
+[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_7a8q4"]
+[ext_resource type="Texture2D" uid="uid://d2isk87tdmlra" path="res://30-AerialCamera/art/sprites/fondParam.png" id="2_doo12"]
+[ext_resource type="Texture2D" uid="uid://d10idnpst78sh" path="res://30-AerialCamera/art/sprites/barre_de_prog.png" id="4_ax63w"]
+[ext_resource type="Texture2D" uid="uid://c48b6vj0krhbm" path="res://30-AerialCamera/art/sprites/boutontkt.png" id="5_cm5ip"]
+[ext_resource type="Texture2D" uid="uid://cf05iot7qsvww" path="res://30-AerialCamera/art/sprites/hand_point_green-removeedBG.png" id="6_j0v15"]
+[ext_resource type="Texture2D" uid="uid://b5q66qw7w8c5k" path="res://30-AerialCamera/art/sprites/hand_point.png" id="7_pcjbm"]
+
+[sub_resource type="Theme" id="Theme_wfvja"]
+default_font = ExtResource("1_7a8q4")
+
+[sub_resource type="Theme" id="Theme_lq7gu"]
+
+[node name="Explication3" type="Node2D"]
+script = ExtResource("1_5t2l3")
+
+[node name="Control" type="Control" parent="."]
+self_modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1926.0
+offset_bottom = 1080.0
+theme = SubResource("Theme_wfvja")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 211.0
+offset_top = 150.0
+offset_right = 1692.0
+offset_bottom = 955.0
+theme = SubResource("Theme_lq7gu")
+texture = ExtResource("2_doo12")
+
+[node name="TitrePart3" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 207.0
+offset_top = 186.0
+offset_right = 1686.0
+offset_bottom = 405.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 70
+text = "Comment jouer ?
+Part.3"
+horizontal_alignment = 1
+
+[node name="ButtonExplicationStart" type="Button" parent="Control"]
+offset_left = 1527.0
+offset_top = 844.0
+offset_right = 1652.0
+offset_bottom = 915.0
+theme_override_font_sizes/font_size = 25
+text = "Start"
+
+[node name="ButtonBackExplication2" type="Button" parent="Control"]
+offset_left = 262.0
+offset_top = 844.0
+offset_right = 337.0
+offset_bottom = 908.0
+theme_override_font_sizes/font_size = 45
+text = "<"
+
+[node name="Paragraphe" type="Label" parent="Control"]
+offset_left = 270.0
+offset_top = 478.0
+offset_right = 1662.0
+offset_bottom = 765.0
+theme_override_font_sizes/font_size = 20
+text = "Ceci sont les jauges generales de tout votre IUT, elles seront mises a jour a chaque debut de niveau, ce sont les moyennes de tous 
+vos batiments
+
+                         Appuyez sur ce bouton afin de passer au tour suivant, tous les trois clics vous passez au niveau suivant, 
+                         MAIS n'oubliez pas, a chaque clic votre argent et l'etat de vos batiments diminuent. 
+                         A chaque niveau vous debloquez un nouveau batiment ! Attention a ne pas negliger les anciens batiments ! 
+             
+             
+           Cette souris indique que le bouton n'est pas cliquable.                 Cette souris indique que le batiment est cliquable. 
+
+
+Maintenant vous savez tout, a vous de jouer ! Bonne Chance ! "
+
+[node name="imgJauge" type="TextureRect" parent="Control"]
+offset_left = 257.0
+offset_top = 378.0
+offset_right = 1636.0
+offset_bottom = 464.0
+texture = ExtResource("4_ax63w")
+
+[node name="imgBoutton" type="TextureRect" parent="Control"]
+offset_left = 257.0
+offset_top = 559.0
+offset_right = 457.0
+offset_bottom = 646.0
+texture = ExtResource("5_cm5ip")
+
+[node name="imgSourisB" type="TextureRect" parent="Control"]
+offset_left = 958.0
+offset_top = 674.0
+offset_right = 1058.0
+offset_bottom = 774.0
+texture = ExtResource("6_j0v15")
+
+[node name="imgBoutton3" type="TextureRect" parent="Control"]
+offset_left = 257.0
+offset_top = 674.0
+offset_right = 357.0
+offset_bottom = 774.0
+texture = ExtResource("7_pcjbm")
+
+[connection signal="pressed" from="Control/ButtonExplicationStart" to="." method="_on_button_skip_pressed"]
+[connection signal="pressed" from="Control/ButtonBackExplication2" to="." method="_on_button_next_explication_pressed"]
