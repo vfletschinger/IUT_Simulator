@@ -1,0 +1,81 @@
+[gd_scene load_steps=6 format=3 uid="uid://dkrqvt3sboy5t"]
+
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Explication1.cs" id="1_7e1qr"]
+[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="1_ihunb"]
+[ext_resource type="Texture2D" uid="uid://d2isk87tdmlra" path="res://30-AerialCamera/art/sprites/fondParam.png" id="2_ygvwd"]
+
+[sub_resource type="Theme" id="Theme_6xl20"]
+default_font = ExtResource("1_ihunb")
+
+[sub_resource type="Theme" id="Theme_kd7pi"]
+
+[node name="Explication1" type="Node2D"]
+script = ExtResource("1_7e1qr")
+
+[node name="Control" type="Control" parent="."]
+self_modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1926.0
+offset_bottom = 1080.0
+theme = SubResource("Theme_6xl20")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 211.0
+offset_top = 150.0
+offset_right = 1692.0
+offset_bottom = 955.0
+theme = SubResource("Theme_kd7pi")
+texture = ExtResource("2_ygvwd")
+
+[node name="TitrePart1" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 207.0
+offset_top = 186.0
+offset_right = 1686.0
+offset_bottom = 405.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 70
+text = "Comment jouer ?
+Part.1"
+horizontal_alignment = 1
+
+[node name="ButtonGoExplication2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 1565.0
+offset_top = 844.0
+offset_right = 1637.0
+offset_bottom = 908.0
+theme_override_font_sizes/font_size = 45
+text = ">"
+
+[node name="ButtonSkipExplication" type="Button" parent="Control"]
+offset_left = 890.0
+offset_top = 844.0
+offset_right = 1015.0
+offset_bottom = 915.0
+theme_override_font_sizes/font_size = 25
+text = "Skip"
+
+[node name="Paragraphe" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 279.0
+offset_top = 431.0
+offset_right = 1638.0
+offset_bottom = 718.0
+theme_override_font_sizes/font_size = 20
+text = "BIENVENUE CHEZ LE MEILLEUR DES DIRECTEURS !!! 
+Votre objectif dans ce jeu est de maintenir votre IUT en bon etat tout au long d'un mandat de 5 ans, simule ici par 5 niveaux. 
+Chacune de ces annees sera divisee en trois tours. En tant que directeur, vous devrez gerer judicieusement votre budget, 
+maintenir la reputation de votre IUT et assurer un haut taux de reussite pour vos etudiants.
+
+A chaque tour, vous aurez des decisions a prendre : investir dans les infrastructures, ameliorer les conditions des enseignants, 
+augmenter la satisfaction des etudiants ou organiser des evenements pour renforcer la reputation de l'IUT.
+
+Attention, vos ressources sont limitees et chaque decision aura des consequences ! Saurez-vous faire les bons choix et mener 
+votre IUT au sommet ? Bonne chance, Directeur !"
+
+[connection signal="pressed" from="Control/ButtonGoExplication2" to="." method="_on_button_next_explication_pressed"]
+[connection signal="pressed" from="Control/ButtonSkipExplication" to="." method="_on_button_skip_pressed"]
