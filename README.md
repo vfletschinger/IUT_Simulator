@@ -1,4 +1,4 @@
-# Projet : MOR-24-T3-B (Team : C# PARTY) <img src="logoT3.png" align="right" width="100">
+# Projet : MOR-24-T3-B (Team : C# PARTY) <img src="screenshot/logoT3.png" align="right" width="100">
 
 ## Introduction
 Dans le cadre de notre deuxième année de BUT Informatique à l'IUT Robert Schuman, nous devons réaliser un projet long, appelé T3, sur trois mois. Notre thème consiste à développer un jeu sérieux sur le thème du directeur d’IUT, inspiré du travail des étudiants de la promotion précédente. Le but est de créer un jeu ludique qui sensibilise les joueurs aux responsabilités d’un directeur, en abordant des enjeux comme la gestion des ressources et l’innovation.
@@ -13,18 +13,13 @@ L'objectif pour vous, joueurs, est de comprendre les enjeux de la gestion d'un I
 ## Capture d'écran
 Voici une capture d'écran pour vous donner un aperçu :
 
-![Capture d'écran](path/to/screenshot.png)
-
-> **Remarque** : Remplacez `path/to/screenshot.png` par le chemin ou l'URL de votre image.
+![Capture d'écran](screenshot/game.png)
 
 ## Téléchargement
 Vous pouvez télécharger le projet à partir des liens suivants :
 
 - **Version stable** : [Lien vers la version stable](#)
 - **Version de développement** : [Lien vers la version de développement](#)
-
-## Documentation
-Consultez la documentation complète ici : [Lien vers la documentation](#)
 
 ## Instructions d'installation
 Pour installer le projet, suivez ces étapes :
@@ -52,10 +47,10 @@ Pour lancer le projet, utilisez la commande suivante :
 > **Remarque** : Ajoutez ici toute configuration préalable nécessaire (variables d'environnement, fichiers de configuration, etc.).
 
 ## Auteurs
-- [Nom 1](mailto:email1@example.com)
-- [Nom 2](mailto:email2@example.com)
+- Valentin FLETSCHINGER
+- Luca VALLET
+- Dylan RAKOTOMAHEFA
+- Victor HATT
 
 ## Licence
-Ce projet est sous licence MIT. Consultez le fichier [LICENSE](LICENSE) pour plus d'informations.
-
----
+Ce projet est sous licence MIT. Consultez le fichier [LICENSE](src/projet30_camra/godot-tutorials-main/LICENSE) pour plus d'informations.
