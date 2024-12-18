@@ -1,0 +1,75 @@
+[gd_scene load_steps=7 format=3 uid="uid://dyyo5lbys5hiy"]
+
+[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="1_142xk"]
+[ext_resource type="Texture2D" uid="uid://blws6mryeg0oa" path="res://30-AerialCamera/art/sprites/Robert.jpg" id="2_xkjx0"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonResume.cs" id="3_6pohb"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonQuit.cs" id="4_1q1ra"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/ButtonSettings.cs" id="4_22hv5"]
+
+[sub_resource type="Theme" id="Theme_y5373"]
+default_font = ExtResource("1_142xk")
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("3_6pohb")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1921.0
+offset_bottom = 1088.0
+theme = SubResource("Theme_y5373")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 211.0
+offset_top = 150.0
+offset_right = 1691.0
+offset_bottom = 956.0
+texture = ExtResource("2_xkjx0")
+
+[node name="TitreJeu" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 207.0
+offset_top = 207.0
+offset_right = 1686.0
+offset_bottom = 426.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 75
+text = "Le meilleur des directeurs
+en pause cafe"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+layout_mode = 0
+offset_left = 711.0
+offset_top = 278.0
+offset_right = 1225.0
+offset_bottom = 1095.0
+alignment = 1
+
+[node name="ButtonStart" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Reprendre"
+
+[node name="ButtonSettings" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Parametres"
+script = ExtResource("4_22hv5")
+
+[node name="ButtonExplication" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Comment jouer"
+
+[node name="ButtonQuit" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Quitter"
+script = ExtResource("4_1q1ra")
+
+[connection signal="pressed" from="Control/VBoxContainer/ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/ButtonSettings" to="Control/VBoxContainer/ButtonSettings" method="_on_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/ButtonExplication" to="." method="_on_bouton_start_explication_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/ButtonQuit" to="Control/VBoxContainer/ButtonQuit" method="_on_pressed"]

@@ -1,0 +1,53 @@
+[gd_scene load_steps=6 format=3 uid="uid://i5rhndw7jg4e"]
+
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/InformationNiveau.cs" id="1_cfq30"]
+[ext_resource type="Texture2D" uid="uid://knlxo02nv7vd" path="res://30-AerialCamera/art/sprites/fondParam.png" id="1_i8xls"]
+[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://MiniGames/Mini2DPlatformer/art/fonts/Hansip.ttf" id="2_x0hqv"]
+
+[sub_resource type="Theme" id="Theme_wk1dl"]
+default_font = ExtResource("2_x0hqv")
+
+[sub_resource type="Theme" id="Theme_drhj1"]
+
+[node name="InformationNiveau" type="Node2D"]
+script = ExtResource("1_cfq30")
+
+[node name="Control" type="Control" parent="."]
+self_modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1926.0
+offset_bottom = 1080.0
+theme = SubResource("Theme_wk1dl")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 211.0
+offset_top = 150.0
+offset_right = 1692.0
+offset_bottom = 955.0
+theme = SubResource("Theme_drhj1")
+texture = ExtResource("1_i8xls")
+
+[node name="TitreInfoNiveau" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 207.0
+offset_top = 207.0
+offset_right = 1686.0
+offset_bottom = 426.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 75
+text = "Recap du niveau : "
+horizontal_alignment = 1
+
+[node name="ButtonSkipRecap" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 1519.0
+offset_top = 844.0
+offset_right = 1637.0
+offset_bottom = 907.0
+theme_override_font_sizes/font_size = 30
+text = "Skip"
+
+[connection signal="pressed" from="Control/ButtonSkipRecap" to="." method="_on_buttuon_skip_info_niveau_pressed"]
