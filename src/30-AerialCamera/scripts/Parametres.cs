@@ -22,15 +22,24 @@ public partial class Parametres : Node2D
 	{
 	}
 
+	///<summary>
+	///ferme la scène de paramètres
+	///</summary>
 	private void _on_button_back_pressed(){
         global.HideParametres(); 
 	}
 
+	///<summary>
+	///baisse le volume de la musique
+	///</summary>
 	private void _on_button_sound_less_pressed(){
 		global.setSonValueDown(2);
 		progressBar.Value = global.getSonValue();
 	}
 
+	///<summary>
+	///augmente le volume de la musique
+	///</summary>
 	private void _on_button_sound_more_pressed(){
 		global.setSonValueUp(2);
 		progressBar.Value = global.getSonValue();

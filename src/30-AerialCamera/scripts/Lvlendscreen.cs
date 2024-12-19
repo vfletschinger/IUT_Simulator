@@ -14,6 +14,10 @@ public partial class Lvlendscreen : CanvasLayer
 	{
 	}
 	
+	///<summary>
+	/// Change la scène en cours (scène de fin de partie) pour revenir à la scène de départ, puis ferme la scène en cours
+	///</summary>
+
 	public void _on_button_restart_pressed()
 	{
 		GetTree().Paused = false;
@@ -21,6 +25,10 @@ public partial class Lvlendscreen : CanvasLayer
 		GetTree().ChangeSceneToFile("res://30-AerialCamera/sceneDentree.tscn");
 		global.HideInformationEnd();
 	}
+
+	///<summary> 
+	/// récupère les noeuds en charge de l'affichage des statistiques de jeu et les réinitialise à la valeur de départ
+	///</summary>
 
 	private void UpdateLabels()
 	{

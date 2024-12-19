@@ -13,7 +13,10 @@ public partial class LvlRecapScreen : CanvasLayer
 	public override void _Process(double delta)
 	{
 	}
-	
+
+	///<summary>
+	/// permet au joueur de relancer la partie. ferme la scène en cours et rouvre la scène de départ
+	///</summary>
 	public void _on_button_restart_pressed()
 	{
 		GetTree().Paused = false;
@@ -22,6 +25,9 @@ public partial class LvlRecapScreen : CanvasLayer
 		GetTree().ChangeSceneToFile("res://30-AerialCamera/sceneDentree.tscn");
 	}
 	
+	///<summary>
+	///permet au joueur de poursuivre la partie, et ferme la scène de fin de niveau
+	///</summary>
 	public void _on_button_next_pressed()
 	{
 		Global global = (Global)GetNode("/root/Global");
@@ -29,6 +35,10 @@ public partial class LvlRecapScreen : CanvasLayer
 		global.HideInformationNiveau();
 	}
 
+
+	///<summary>
+	///récupère les noeuds en charge de l'affichage des statistiques et les met à jour pour afficher les informations de fin de niveau
+	///</summary>
 	private void UpdateLabels()
 	{
 		var global = (Global)GetNode("/root/Global");
