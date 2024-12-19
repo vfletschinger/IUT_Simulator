@@ -1,0 +1,85 @@
+[gd_scene load_steps=4 format=3 uid="uid://be7nbny3xhak0"]
+
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/Licence.cs" id="1_4qew8"]
+[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_kvs28"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eaka7"]
+bg_color = Color(0, 0.368627, 0.329412, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.568627, 0.2, 0.8, 1)
+shadow_size = 50
+
+[node name="Licence" type="Node2D"]
+script = ExtResource("1_4qew8")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1922.0
+offset_bottom = 1077.0
+
+[node name="Panel_Main" type="Panel" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 211.0
+offset_top = 150.0
+offset_right = -238.0
+offset_bottom = -118.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_eaka7")
+
+[node name="TitreLicence" type="Label" parent="Control/Panel_Main"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 57.0
+offset_right = 1475.0
+offset_bottom = 276.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_kvs28")
+theme_override_font_sizes/font_size = 75
+text = "Notre licence :"
+horizontal_alignment = 1
+
+[node name="ButtonExit" type="Button" parent="Control/Panel_Main"]
+layout_mode = 0
+offset_left = 1291.0
+offset_top = 694.0
+offset_right = 1420.0
+offset_bottom = 757.0
+theme_override_fonts/font = ExtResource("1_kvs28")
+theme_override_font_sizes/font_size = 30
+text = "Quitter"
+
+[node name="Paragraphe" type="Label" parent="Control/Panel_Main"]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 158.0
+offset_right = 1427.0
+offset_bottom = 653.0
+theme_override_fonts/font = ExtResource("1_kvs28")
+theme_override_font_sizes/font_size = 20
+text = "MIT License :
+
+Copyright (c) 2024 Mina Pêcheux
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation 
+files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, 
+modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the 
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE 
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR 
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR 
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+Cette Licence donne la liberte aux prochains utilisateurs de modifier ou partager le code afin d'etre plus accessible."
+
+[connection signal="pressed" from="Control/Panel_Main/ButtonExit" to="." method="_on_button_exit_pressed"]

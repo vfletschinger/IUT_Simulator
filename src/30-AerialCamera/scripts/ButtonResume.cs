@@ -24,4 +24,9 @@ public partial class ButtonResume : Node2D
 		Global global = (Global)GetNode("/root/Global");
         global.showExplication1(); 
 	}
+
+	private void _on_button_licence_pressed(){
+        Global global = (Global)GetNode("/root/Global");
+        global.showLicence(); 
+    }
 }

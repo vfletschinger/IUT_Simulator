@@ -1,4 +1,4 @@
-[gd_scene load_steps=41 format=3 uid="uid://dyo5b516nqm"]
+[gd_scene load_steps=44 format=3 uid="uid://dyo5b516nqm"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/CursorManager.cs" id="1_o35j5"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Demo.cs" id="1_tp0bj"]
@@ -10,11 +10,14 @@
 [ext_resource type="Texture2D" uid="uid://squths3pnkpi" path="res://30-AerialCamera/art/models/least rounded/progress bar least rounded over.png" id="22_r7vbt"]
 [ext_resource type="Texture2D" uid="uid://fnqfykcngogj" path="res://30-AerialCamera/art/models/most rounded/progress bar most rounded progress green.png" id="23_rqluw"]
 [ext_resource type="Texture2D" uid="uid://bpws4n3d3grbm" path="res://30-AerialCamera/art/models/medium rounded/progress bar medium rounded progress blue.png" id="24_4ml4b"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/pgbRep.cs" id="25_i7wjt"]
 [ext_resource type="Texture2D" uid="uid://rqsulvge7li4" path="res://30-AerialCamera/art/models/most rounded/progress bar most rounded progress red.png" id="25_p3gw1"]
 [ext_resource type="PackedScene" uid="uid://do1a4ve8bakm0" path="res://30-AerialCamera/interface.tscn" id="27_0i37b"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/pgbEtat.cs" id="27_5rmfd"]
 [ext_resource type="PackedScene" uid="uid://domkyv58j75dv" path="res://30-AerialCamera/art/models/path_tilesLong.glb" id="28_boja5"]
 [ext_resource type="AudioStream" uid="uid://bofy8xn1f1wku" path="res://30-AerialCamera/son/Coc Theme.mp3" id="28_n7st3"]
 [ext_resource type="PackedScene" uid="uid://okc6qrx3d20t" path="res://30-AerialCamera/art/models/tree_large.glb" id="29_bpsvq"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/pgbReussite.cs" id="29_kxmcf"]
 [ext_resource type="PackedScene" uid="uid://b5s2sm6dsg4ie" path="res://30-AerialCamera/art/models/tree_small.glb" id="30_gd5yh"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Bat_cliquable/CGBIGAREA.cs" id="45_3jlhn"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Bat_cliquable/INFORMATIQUEAREA.cs" id="47_s4k72"]
@@ -500,6 +503,7 @@ nine_patch_stretch = true
 texture_under = ExtResource("21_cglk3")
 texture_over = ExtResource("22_r7vbt")
 texture_progress = ExtResource("23_rqluw")
+script = ExtResource("25_i7wjt")
 
 [node name="ProgressBarEtat" type="TextureProgressBar" parent="."]
 offset_left = 990.0
@@ -511,6 +515,7 @@ nine_patch_stretch = true
 texture_under = ExtResource("21_cglk3")
 texture_over = ExtResource("22_r7vbt")
 texture_progress = ExtResource("24_4ml4b")
+script = ExtResource("27_5rmfd")
 
 [node name="ProgressBarReussite" type="TextureProgressBar" parent="."]
 offset_left = 1450.0
@@ -522,6 +527,7 @@ nine_patch_stretch = true
 texture_under = ExtResource("21_cglk3")
 texture_over = ExtResource("22_r7vbt")
 texture_progress = ExtResource("25_p3gw1")
+script = ExtResource("29_kxmcf")
 
 [node name="LabelReputation" type="Label" parent="."]
 offset_left = 565.0

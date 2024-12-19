@@ -23,6 +23,7 @@ public partial class Demo : Node3D
 		tourLabel = GetNode<Label>("ControlTour/Niveau");
 		UpdateTour();
 		UpdateBuildingInteractivity();
+        StoreInitialValues();
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -35,6 +36,19 @@ public partial class Demo : Node3D
 		tour ++; 
 		UpdateTour();
 		UpdateBuildingInteractivity();
+
+		if (niveau == 69)
+        {
+            GD.Print("ENDS -> SCREEN DISPLAYED");
+            GD.Print("Niveau est bien égal à 69");
+            var lvlendscreen = GD.Load<PackedScene>("res://30-AerialCamera/lvlendscreen.tscn").Instantiate();
+            AddChild(lvlendscreen);
+            GetTree().Paused = true;
+        }
+        else
+        {
+            GD.Print("Niveau n'est pas égal à 69. NIVEAU = " + niveau);
+        }
 	}
 
 	private void UpdateTour()
@@ -83,18 +97,44 @@ public partial class Demo : Node3D
 	
 
 	public void _on_next_tour_pressed()
-	{	
-		Global global = (Global)GetNode("/root/Global");
-		int currentNV = niveau; 
-		if (tour == 15){
-			GD.Print("Niveau 16 !");
-			global.showInformationEnd();
-		}
-		NextLevel();
-		if (currentNV != niveau){
-        	global.showInformationNiveau(); 
-		}
-		global.setNiveau(niveau);
-		global.diminueEtatGeneral();
-	}
+    {
+        Global global = (Global)GetNode("/root/Global");
+        int OLD_NV = niveau; 
+        GD.Print("OLD_NV : " + OLD_NV);
+        if (tour == 15){
+            GD.Print("Niveau 16 !");
+            global.showInformationEnd();
+            GetTree().Paused = true;
+        }
+        NextLevel();
+        GD.Print("Niveau apres : NextLevel() :" + niveau);
+        if (OLD_NV == (niveau - 1)) {
+            global.showInformationNiveau();
+            StoreInitialValues(); 
+            GetTree().Paused = true;
+
+        }
+        else {
+            GD.Print("pas de StoreInitialValues()");
+        }
+
+        global.setNiveau(niveau);
+        global.diminueEtatGeneral();
+    }
+
+	private void StoreInitialValues()
+    {
+        GD.Print("StoreInitialValues for level " + niveau);
+        Global global = (Global)GetNode("/root/Global");
+        global.startLVL_money = global.gain;
+        /*
+        global.startLVL_reputation = global.getMoyennReputation();
+        global.startLVL_taux_reussite = global.getMoyennetaux_reussite();
+        global.startLVL_etat_general = global.getMoyenneetat_general;
+        */
+        GD.Print("Money : " + global.startLVL_money + "€");
+        GD.Print("Reputation : " + global.startLVL_reputation);
+        GD.Print("Taux de reussite : " + global.startLVL_taux_reussite);
+        GD.Print("Etat General : " + global.startLVL_etat_general);
+    }
 }

@@ -1,13 +1,19 @@
-[gd_scene load_steps=6 format=3 uid="uid://dox7lsihv3w2r"]
+[gd_scene load_steps=5 format=3 uid="uid://dox7lsihv3w2r"]
 
 [ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_jllrb"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Explication2.cs" id="1_w03dq"]
-[ext_resource type="Texture2D" uid="uid://d2isk87tdmlra" path="res://30-AerialCamera/art/sprites/fondParam.png" id="2_ytcdd"]
 
 [sub_resource type="Theme" id="Theme_0133v"]
 default_font = ExtResource("1_jllrb")
 
-[sub_resource type="Theme" id="Theme_vg3iq"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yea75"]
+bg_color = Color(0, 0.368627, 0.329412, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.568627, 0.2, 0.8, 1)
+shadow_size = 50
 
 [node name="Explication2" type="Node2D"]
 script = ExtResource("1_w03dq")
@@ -21,57 +27,64 @@ offset_right = 1926.0
 offset_bottom = 1080.0
 theme = SubResource("Theme_0133v")
 
-[node name="TextureRect" type="TextureRect" parent="Control"]
-layout_mode = 0
-offset_left = 211.0
-offset_top = 150.0
-offset_right = 1692.0
-offset_bottom = 955.0
-theme = SubResource("Theme_vg3iq")
-texture = ExtResource("2_ytcdd")
+[node name="Panel_Main" type="Panel" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 90.0
+offset_top = 123.0
+offset_right = -71.0
+offset_bottom = -112.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_yea75")
 
-[node name="TitrePart2" type="Label" parent="Control"]
+[node name="TitrePart2" type="Label" parent="Control/Panel_Main"]
 layout_mode = 0
-offset_left = 207.0
-offset_top = 186.0
-offset_right = 1686.0
-offset_bottom = 405.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
+offset_left = 117.0
+offset_top = 63.0
+offset_right = 1596.0
+offset_bottom = 282.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 70
 text = "Comment jouer ?
 Part.2"
 horizontal_alignment = 1
 
-[node name="ButtonGoExplication3" type="Button" parent="Control"]
+[node name="ButtonGoExplication3" type="Button" parent="Control/Panel_Main"]
 layout_mode = 0
-offset_left = 1565.0
-offset_top = 844.0
-offset_right = 1637.0
-offset_bottom = 908.0
+offset_left = 1475.0
+offset_top = 721.0
+offset_right = 1547.0
+offset_bottom = 785.0
 theme_override_font_sizes/font_size = 45
 text = ">"
 
-[node name="ButtonSkipExplication" type="Button" parent="Control"]
-offset_left = 890.0
-offset_top = 844.0
-offset_right = 1015.0
-offset_bottom = 915.0
+[node name="ButtonSkipExplication" type="Button" parent="Control/Panel_Main"]
+layout_mode = 0
+offset_left = 800.0
+offset_top = 721.0
+offset_right = 925.0
+offset_bottom = 792.0
 theme_override_font_sizes/font_size = 25
 text = "Skip"
 
-[node name="ButtonBackExplication1" type="Button" parent="Control"]
-offset_left = 262.0
-offset_top = 844.0
-offset_right = 337.0
-offset_bottom = 908.0
+[node name="ButtonBackExplication1" type="Button" parent="Control/Panel_Main"]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 721.0
+offset_right = 247.0
+offset_bottom = 785.0
 theme_override_font_sizes/font_size = 45
 text = "<"
 
-[node name="Paragraphe" type="Label" parent="Control"]
-offset_left = 279.0
-offset_top = 431.0
-offset_right = 1638.0
-offset_bottom = 718.0
+[node name="Paragraphe" type="Label" parent="Control/Panel_Main"]
+layout_mode = 0
+offset_left = 189.0
+offset_top = 308.0
+offset_right = 1562.0
+offset_bottom = 653.0
 theme_override_font_sizes/font_size = 20
 text = "Votre principal ennemi dans ce jeu : L'ARGENT !  
 Mais ne vous inquietez pas, l'Etat, la region et la ville vous versent une subvention mensuelle pour subvenir aux besoins de votre IUT.  
@@ -87,6 +100,6 @@ Prenez garde a bien equilibrer vos ressources pour eviter la faillite tout en ma
 votre IUT !
 "
 
-[connection signal="pressed" from="Control/ButtonGoExplication3" to="." method="_on_button_next_explication_pressed"]
-[connection signal="pressed" from="Control/ButtonSkipExplication" to="." method="_on_button_skip_pressed"]
-[connection signal="pressed" from="Control/ButtonBackExplication1" to="." method="_on_button_back_explication_pressed"]
+[connection signal="pressed" from="Control/Panel_Main/ButtonGoExplication3" to="." method="_on_button_next_explication_pressed"]
+[connection signal="pressed" from="Control/Panel_Main/ButtonSkipExplication" to="." method="_on_button_skip_pressed"]
+[connection signal="pressed" from="Control/Panel_Main/ButtonBackExplication1" to="." method="_on_button_back_explication_pressed"]

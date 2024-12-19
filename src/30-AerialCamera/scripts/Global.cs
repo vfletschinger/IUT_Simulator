@@ -11,6 +11,7 @@ public partial class Global : Node
     private PackedScene explication1ScenePacked; 
     private PackedScene explication2ScenePacked; 
     private PackedScene explication3ScenePacked; 
+    private PackedScene licenceScenePacked; 
     private Node menuInstance;
     private Node paramInstance;
     private Node infoInstance; 
@@ -18,6 +19,7 @@ public partial class Global : Node
     private Node explication1Instance;
     private Node explication2Instance;
     private Node explication3Instance;
+    private Node licenceInstance;
 
     public int[] eleves = {98,103,101,112,90};
     public int[] enseignants = {30,25,23,35,28};
@@ -25,9 +27,18 @@ public partial class Global : Node
     public int[] etat_general = {30,40,32,42,48};
     public int[] taux_reussite = {70,66,62,79,75};
     public int gain = 0;
+
+    public int startLVL_eleves = 0;
+    public int startLVL_money = 0;
+
+    public int startLVL_reputation = 50;
+    public int startLVL_etat_general = 50;
+    public int startLVL_taux_reussite = 50;
     public int sonValue; 
     private int niveau;
 
+    public float currentMoney = 0;
+	public float targetMoney = 50000;
 
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
@@ -35,11 +46,12 @@ public partial class Global : Node
         // Charger la scène (si nécessaire)
         menuScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/menu.tscn");
         paramScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/parametres.tscn");
-        infoScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/informationNiveau.tscn");
-        recapEndScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/informationEnd.tscn");
+        infoScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/LVLRecapScreen.tscn");
+        recapEndScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/lvlendscreen.tscn");
         explication1ScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/explication1.tscn");
         explication2ScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/explication2.tscn");
         explication3ScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/explication3.tscn");
+        licenceScenePacked = (PackedScene)ResourceLoader.Load("res://30-AerialCamera/licence.tscn");
         sonValue = 100;
 
 	}
@@ -113,7 +125,14 @@ public partial class Global : Node
         }
     }
 
-
+    public void showLicence()
+    {
+        if (licenceInstance == null)
+        {
+            licenceInstance = licenceScenePacked.Instantiate();
+            GetTree().Root.AddChild(licenceInstance);
+        }
+    }
 
 
 
@@ -180,7 +199,14 @@ public partial class Global : Node
         }
     }
 
-
+    public void HideLicence()
+    {
+        if (licenceInstance != null)
+        {
+            licenceInstance.QueueFree();
+            licenceInstance = null;
+        }
+    }
 
 
 
@@ -220,5 +246,30 @@ public partial class Global : Node
 
     public int getNiveau(){
         return niveau;
+    }
+
+    public int getMoyenneEtat(){
+        int sum = 0;
+        for(int i=0; i<niveau; i++){
+            sum += etat_general[i];
+        }
+        return (int)(sum/niveau);
+    }
+
+    public int getMoyenneReputation(){
+        int sum = 0;
+        for(int i=0; i<niveau; i++){
+            sum += reputation[i];
+        }
+        return (int)(sum/niveau);
+    }
+
+
+    public int getMoyenneReussite(){
+        int sum = 0;
+        for(int i=0; i<niveau; i++){
+            sum += taux_reussite[i];
+        }
+        return (int)(sum/niveau);
     }
 }
