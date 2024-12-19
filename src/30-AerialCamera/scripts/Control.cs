@@ -31,13 +31,6 @@ public partial class Control : Godot.Control
 	public Global global;
 	private const float incrementSpeed = 2000000.0f; // Vitesse d'incrémentation
 
-	/// <summary>
-	/// Vitesse d'incrémentation de l'argent.
-	/// </summary>
-	/// <value>
-	/// Valeur constante de type float. Par exemple, 20000.0f.
-	/// </value>
-	private const float incrementSpeed = 20000.0f;
 
 	/// <summary>
 	/// Méthode appelée lorsque le nœud entre dans l'arbre de scène pour la première fois.

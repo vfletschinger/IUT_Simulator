@@ -32,6 +32,14 @@ public partial class Demo : Node3D
 	private int niveau = 1;
 
 	/// <summary>
+	/// Niveau actuel du mandat.
+	/// </summary>
+	/// <value>
+	/// Valeur entière positive.
+	/// </value>
+	private int batUnlock = 1;
+
+	/// <summary>
 	/// Dictionnaire des bâtiments disponibles par niveau.
 	/// </summary>
 	/// <value>
@@ -59,9 +67,6 @@ public partial class Demo : Node3D
 
 		// Met à jour l'interactivité des bâtiments.
 		UpdateBuildingInteractivity();
-
-		// Stocke les valeurs initiales.
-		StoreInitialValues();
 	}
 
 	/// <summary>
@@ -72,7 +77,28 @@ public partial class Demo : Node3D
 	/// </param>
 	public override void _Process(double delta)
 	{
+		// met à jour automatiquement les labels LabelReputation, LabelEtat et LabelTaux en fonction des moyennes du général
+		//UpdateLabels();
 	}
+
+
+	public void UpdateLabels(){
+		// Récupère le nœud global.
+		Global global = (Global)GetNode("/root/Global");
+
+		// Récupère les labels pour afficher les informations.
+		Label rep = GetNode<Label>("LabelReputation");
+		Label etat = GetNode<Label>("LabelGeneral");
+		Label taux = GetNode<Label>("LabelReussite");
+
+		// Met à jour les labels.
+		rep.Text = global.getMoyenneReputation().ToString() + " %";
+		etat.Text = global.getMoyenneEtat().ToString() + " %";
+		taux.Text = global.getMoyenneReussite().ToString() + " %";
+		GD.Print("UpdateLabels");
+		GD.Print(global.getMoyenneReussite().ToString());
+	}
+
 
 	/// <summary>
 	/// Méthode pour passer au tour suivant.
@@ -87,23 +113,6 @@ public partial class Demo : Node3D
 
 		// Met à jour l'interactivité des bâtiments.
 		UpdateBuildingInteractivity();
-
-		// Vérifie si la partie est terminée (niveau est égal à 69)
-		if (niveau == 69)
-		{
-			GD.Print("ENDS -> SCREEN DISPLAYED");
-			GD.Print("Niveau est bien égal à 69");
-
-			// Charge et instancie l'écran de fin de niveau.
-			var lvlendscreen = GD.Load<PackedScene>("res://30-AerialCamera/lvlendscreen.tscn").Instantiate();
-			AddChild(lvlendscreen);
-
-			GetTree().Paused = true;
-		}
-		else
-		{
-			GD.Print("Niveau n'est pas égal à 69. NIVEAU = " + niveau);
-		}
 	}
 
 	/// <summary>
@@ -111,11 +120,19 @@ public partial class Demo : Node3D
 	/// </summary>
 	private void UpdateTour()
 	{
-		// Met à jour le niveau en fonction du tour.
-		niveau = getNiveau();
+		niveau = getNiveau(niveau);
+		int tourActuel = getTour();
+		tourLabel.Text = "Mandat N° : " + niveau.ToString() + " / Année : " + tourActuel.ToString();
+	}
 
-		// Met à jour le texte du label.
-		tourLabel.Text = "LVL : " + niveau.ToString() + " / Tour : " + tour.ToString();
+	private int getTour(){
+		if (tour <= 15){
+			return tour % 5;
+		} 
+		else {
+			return tour; 
+		}
+
 	}
 
 	/// <summary>
@@ -124,14 +141,13 @@ public partial class Demo : Node3D
 	/// <returns>
 	/// Le niveau actuel.
 	/// </returns>
-	private int getNiveau()
+	private int getNiveau(int niv)
 	{
-		if (tour >= 1 && tour <= 3) return 1;
-		if (tour >= 4 && tour <= 6) return 2;
-		if (tour >= 7 && tour <= 9) return 3;
-		if (tour >= 10 && tour <= 12) return 4;
-		if (tour >= 13 && tour <= 15) return 5;
-		return 69;
+		if (tour >= 1 && tour <= 5) return 1;
+		if (tour >= 6 && tour <= 10) return 2;
+		if (tour >= 11 && tour <= 15) return 3;
+		return niv; 
+
 	}
 
 	/// <summary>
@@ -154,10 +170,10 @@ public partial class Demo : Node3D
 					var area = building.GetNode<Area3D>("Area3D");
 					if (area != null)
 					{
-						GD.Print("Area3D FOUND for building: " + building.Name + " , Cliquable : " + levelBuildings[niveau].Contains(building.Name).ToString());
+						GD.Print("Area3D FOUND for building: " + building.Name + " , Cliquable : " + levelBuildings[batUnlock].Contains(building.Name).ToString());
 
 						// Met à jour l'interactivité du bâtiment.
-						area.SetBlockSignals(!levelBuildings[niveau].Contains(building.Name));
+						area.SetBlockSignals(!levelBuildings[batUnlock].Contains(building.Name));
 					}
 					else
 					{
@@ -173,73 +189,24 @@ public partial class Demo : Node3D
 	/// </summary>
 	public void _on_next_tour_pressed()
 	{
-		// Récupère le nœud global.
 		Global global = (Global)GetNode("/root/Global");
-
-		// Stocke le niveau actuel.
 		int OLD_NV = niveau;
-		GD.Print("OLD_NV : " + OLD_NV);
-
-		// Vérifie si la partie est fini
-		if (tour == 15)
-		{
-			GD.Print("Niveau 16 !");
-
-			// Affiche les informations de fin.
+        if (tour == 5 || tour == 10 || tour == 15){
+			batUnlock += 2; 
+			if (batUnlock > 5){
+				batUnlock = 5;
+			}
 			global.showInformationEnd();
-
-			// Met le jeu en pause.
+			global.donEtat();
 			GetTree().Paused = true;
 		}
-
-		// Passe au tour suivant.
-		NextLevel();
-		GD.Print("Niveau apres : NextLevel() :" + niveau);
-
-		// Vérifie si on passe au niveau suivant.
-		if (OLD_NV == (niveau - 1))
-		{
-			// Affiche les informations du niveau.
+		else{
 			global.showInformationNiveau();
-
-			// Stocke les valeurs du début du niveau
-			StoreInitialValues();
-
-			// Met le jeu en pause.
 			GetTree().Paused = true;
 		}
-		else
-		{
-			GD.Print("pas de StoreInitialValues()");
-		}
-
-		// Met à jour le niveau et diminue l'état général.
+		NextLevel();
 		global.setNiveau(niveau);
 		global.diminueEtatGeneral();
-	}
-
-	/// <summary>
-	/// Stocke les valeurs initiales pour le niveau actuel.
-	/// </summary>
-	private void StoreInitialValues()
-	{
-		GD.Print("StoreInitialValues for level " + niveau);
-
-		// Récupère le nœud global.
-		Global global = (Global)GetNode("/root/Global");
-
-		// Stocke les valeurs initiales.
-		global.startLVL_money = global.gain;
-		/*		
-		! global.startLVL_reputation = global.getMoyennReputation();
-		! global.startLVL_taux_reussite = global.getMoyennetaux_reussite();
-		! global.startLVL_etat_general = global.getMoyenneetat_general;
-		*/
-
-		// Affiche les valeurs initiales qu'on a stocké
-		GD.Print("Money : " + global.startLVL_money + "€");
-		GD.Print("Reputation : " + global.startLVL_reputation);
-		GD.Print("Taux de reussite : " + global.startLVL_taux_reussite);
-		GD.Print("Etat General : " + global.startLVL_etat_general);
+		global.donArgentRegion();
 	}
 }

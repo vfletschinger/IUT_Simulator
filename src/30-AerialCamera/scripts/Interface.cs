@@ -287,7 +287,7 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Techniques de Commercialisation !"){
 			if (global.etat_general[3] <= 60){
-				global.etat_general[3] = global.etat_general[3]] + 40;
+				global.etat_general[3] = global.etat_general[3] + 40;
 				global.reputation[3] = global.reputation[3] + 10;
 				global.targetMoney -= 5000000;
 			}

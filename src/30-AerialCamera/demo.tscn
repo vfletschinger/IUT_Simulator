@@ -545,7 +545,7 @@ offset_right = 1189.0
 offset_bottom = 81.0
 theme_override_colors/font_color = Color(0.133333, 0, 0, 1)
 theme_override_font_sizes/font_size = 25
-text = "Etat général : "
+text = "Etat général :"
 
 [node name="LabelReussite" type="Label" parent="."]
 offset_left = 1480.0
@@ -554,7 +554,7 @@ offset_right = 1698.0
 offset_bottom = 80.0
 theme_override_colors/font_color = Color(0.133333, 0, 0, 1)
 theme_override_font_sizes/font_size = 25
-text = "Taux de réussite : "
+text = "Taux de réussite :"
 
 [node name="Interface" parent="." instance=ExtResource("27_0i37b")]
 

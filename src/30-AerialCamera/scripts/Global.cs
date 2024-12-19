@@ -284,6 +284,7 @@ public partial class Global : Node
     }
 
 
+
     // Méthodes pour définir ou récupérer des valeurs globales
     public void setNiveau(int niv){
         niveau = niv; 
