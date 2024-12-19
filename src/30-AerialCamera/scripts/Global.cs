@@ -40,6 +40,8 @@ public partial class Global : Node
     public float currentMoney = 0; 
 	public float targetMoney = 10000000;
 
+    public AudioStreamPlayer _audioPlayer;
+
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
@@ -306,6 +308,10 @@ public partial class Global : Node
     
     public int getSonValue(){
         return sonValue;
+    }
+
+    public void setSonValue(int value){
+        sonValue = value;
     }
 
     public int getNiveau(){

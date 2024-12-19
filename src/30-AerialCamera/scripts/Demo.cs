@@ -59,6 +59,9 @@ public partial class Demo : Node3D
 	/// </summary>
 	public override void _Ready()
 	{
+		Global global = (Global)GetNode("/root/Global");
+        global._audioPlayer = GetNode<AudioStreamPlayer>("Son");
+		
 		// Récupère le label pour afficher le tour actuel.
 		tourLabel = GetNode<Label>("ControlTour/Niveau");
 

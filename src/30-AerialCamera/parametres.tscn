@@ -127,6 +127,7 @@ offset_bottom = 454.0
 theme_override_font_sizes/font_size = 35
 text = "Off"
 
+[connection signal="pressed" from="Control/Panel_Main/CheckButton" to="." method="_on_button_on_pressed"]
 [connection signal="pressed" from="Control/Panel_Main/ButtonBack" to="." method="_on_button_back_pressed"]
 [connection signal="pressed" from="Control/Panel_Main/ButtonSoundMore" to="." method="_on_button_sound_more_pressed"]
 [connection signal="pressed" from="Control/Panel_Main/ButtonSoundLess" to="." method="_on_button_sound_less_pressed"]
