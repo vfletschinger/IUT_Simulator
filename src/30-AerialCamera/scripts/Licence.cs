@@ -13,8 +13,12 @@ public partial class Licence : Node2D
 	{
 	}
 
+/// <summary>
+/// ferme la fenêtre sur appui du bouton "quitter", en utilisant la méthode globale HideLicence() qui supprime l'instance de la scène si elle existe
+/// </summary>
+
 	private void _on_button_exit_pressed(){
-        Global global = (Global)GetNode("/root/Global");
-        global.HideLicence();
-    }
+		Global global = (Global)GetNode("/root/Global");
+		global.HideLicence();
+	}
 }
