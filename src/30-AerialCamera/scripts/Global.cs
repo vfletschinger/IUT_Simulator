@@ -28,24 +28,17 @@ public partial class Global : Node
     private Node licenceInstance;
 
     // Différentes données globales du jeu
-    public int[] eleves = {98,103,101,112,90};
-    public int[] enseignants = {30,25,23,35,28};
+    public int[] eleves = {260,290,250,270,210};
+    public int[] enseignants = {18,20,18,19,16};
     public int[] reputation = {45,60,48,73,51};
     public int[] etat_general = {30,40,32,42,48};
     public int[] taux_reussite = {70,66,62,79,75};
-    public int gain = 0; // Gain accumulé durant le tour actuel 
-    public int startLVL_eleves = 0; // Nombre initial d'élèves
-    public int startLVL_money = 0; // Argent initial
-
-    // Valeurs par défaut pour les jauges
-    public int startLVL_reputation = 50;
-    public int startLVL_etat_general = 50;
-    public int startLVL_taux_reussite = 50;
+    public int gain = -1000000; // Perte d'argent par tours
     public int sonValue; // Volume de la musique 
-    private int niveau; // Niveau actuel du jeu
+    public int niveau; // Niveau actuel du jeu
 
     public float currentMoney = 0; 
-	public float targetMoney = 50000;
+	public float targetMoney = 10000000;
 
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
@@ -101,7 +94,6 @@ public partial class Global : Node
         {
             infoInstance = infoScenePacked.Instantiate();
             GetTree().Root.AddChild(infoInstance);
-            gain += 10000;
         }
     }
 
@@ -281,6 +273,14 @@ public partial class Global : Node
                 etat_general[i]=0;
             }
         }
+    }
+
+    public void donArgentRegion(){
+        targetMoney += gain;
+    }
+
+    public void donEtat(){
+        targetMoney += 10000000;
     }
 
 

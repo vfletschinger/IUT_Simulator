@@ -18,7 +18,6 @@ public partial class Lvlendscreen : CanvasLayer
 	{
 		GetTree().Paused = false;
 		Global global = (Global)GetNode("/root/Global");
-		GetTree().ChangeSceneToFile("res://30-AerialCamera/sceneDentree.tscn");
 		global.HideInformationEnd();
 	}
 
@@ -31,25 +30,39 @@ public partial class Lvlendscreen : CanvasLayer
 			var labelReputation = GetNode<Label>("Panel_Main/Label_Reputation");
 			var labelEtatGeneral = GetNode<Label>("Panel_Main/Label_EtatGeneral");
 			var labelTauxReussite = GetNode<Label>("Panel_Main/Label_TauxDeReussite");
+			var labelbatunlock = GetNode<Label>("Panel_Main/LabelBatDebloques");
 
 			if (labelMoney != null)
 			{
-				labelMoney.Text += global.startLVL_money.ToString() + " € ";
+				labelMoney.Text += global.targetMoney + " € ";
 			}
 
 			if (labelReputation != null)
 			{
-				labelReputation.Text += global.startLVL_reputation.ToString();
+				labelReputation.Text += global.getMoyenneReputation().ToString();
 			}
 
 			if (labelEtatGeneral != null)
 			{
-				labelEtatGeneral.Text += global.startLVL_etat_general.ToString();
+				labelEtatGeneral.Text += global.getMoyenneEtat().ToString();
 			}
 
 			if (labelTauxReussite != null)
 			{
-				labelTauxReussite.Text += global.startLVL_taux_reussite.ToString();
+				labelTauxReussite.Text += global.getMoyenneReussite().ToString();
+			}
+
+			if (labelbatunlock != null)
+			{
+				if (global.niveau == 1){
+					labelbatunlock.Text += "Au prochain mandat vous débloquez : Information et Communication - Génie civil";
+				}
+				else if (global.niveau == 2){
+					labelbatunlock.Text += "Au prochain mandat vous débloquez : Chimie - Technique de Commercialisation";
+				}
+				else {
+					labelbatunlock.Text += "Vous avez débloqué tous les batiments";
+				}
 			}
 		}
 	}

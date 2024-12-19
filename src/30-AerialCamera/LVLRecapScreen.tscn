@@ -35,7 +35,7 @@ offset_right = 789.0
 offset_bottom = 807.0
 theme_override_colors/font_color = Color(0.816116, 0.810216, 0, 1)
 theme_override_font_sizes/font_size = 70
-text = "RESTART"
+text = "RELANCER JEU"
 
 [node name="Button_Next" type="Button" parent="Panel_Main"]
 layout_mode = 0
@@ -45,7 +45,7 @@ offset_right = 1709.0
 offset_bottom = 802.0
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_font_sizes/font_size = 70
-text = "NEXT ->"
+text = "ANNÉE SUIVANTE"
 
 [node name="Label_FinMandat" type="Label" parent="Panel_Main"]
 layout_mode = 0
@@ -63,7 +63,7 @@ offset_top = 162.0
 offset_right = 1755.0
 offset_bottom = 250.0
 theme_override_font_sizes/font_size = 50
-text = "Recapitualtif : "
+text = "Récapitualtif : "
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -84,7 +84,7 @@ offset_top = 333.0
 offset_right = 1576.0
 offset_bottom = 415.0
 theme_override_font_sizes/font_size = 50
-text = "Reputation : "
+text = "Réputation : "
 vertical_alignment = 1
 
 [node name="Label_EtatGeneral" type="Label" parent="Panel_Main"]
@@ -94,7 +94,7 @@ offset_top = 417.0
 offset_right = 1547.0
 offset_bottom = 499.0
 theme_override_font_sizes/font_size = 50
-text = "Etat general : "
+text = "État général : "
 vertical_alignment = 1
 
 [node name="Label_TauxDeReussite" type="Label" parent="Panel_Main"]

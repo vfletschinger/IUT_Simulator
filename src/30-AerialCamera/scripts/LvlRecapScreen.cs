@@ -29,8 +29,7 @@ public partial class LvlRecapScreen : CanvasLayer
 		global.HideInformationNiveau();
 	}
 
-	private void UpdateLabels()
-	{
+	private void UpdateLabels(){
 		var global = (Global)GetNode("/root/Global");
 		if (global != null)
 		{
@@ -41,23 +40,28 @@ public partial class LvlRecapScreen : CanvasLayer
 
 			if (labelMoney != null)
 			{
-				labelMoney.Text += global.startLVL_money.ToString() + " € ";
+				labelMoney.Text = "Argent : " + global.targetMoney.ToString() + " € ";
 			}
 
 			if (labelReputation != null)
 			{
-				labelReputation.Text += global.startLVL_reputation.ToString();
+				labelReputation.Text = "Réputation : " + global.getMoyenneReputation();
 			}
 
 			if (labelEtatGeneral != null)
 			{
-				labelEtatGeneral.Text += global.startLVL_etat_general.ToString();
+				labelEtatGeneral.Text = "État général : " + global.getMoyenneEtat();
 			}
 
 			if (labelTauxReussite != null)
 			{
-				labelTauxReussite.Text += global.startLVL_taux_reussite.ToString();
+				labelTauxReussite.Text = "Taux de réussite : " + global.getMoyenneReussite();
 			}
 		}
+		else
+		{
+			GD.PrintErr("Erreur : Impossible de trouver le singleton Global.");
+		}
 	}
+
 }

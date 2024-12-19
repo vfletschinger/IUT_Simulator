@@ -81,18 +81,18 @@ text = "<"
 
 [node name="Paragraphe" type="Label" parent="Control/Panel_Main"]
 layout_mode = 0
-offset_left = 189.0
+offset_left = 164.0
 offset_top = 308.0
-offset_right = 1562.0
+offset_right = 1558.0
 offset_bottom = 653.0
 theme_override_font_sizes/font_size = 20
 text = "Votre principal ennemi dans ce jeu : L'ARGENT !  
-Mais ne vous inquietez pas, l'Etat, la region et la ville vous versent une subvention mensuelle pour subvenir aux besoins de votre IUT.  
-Cependant, si vos depenses deviennent trop importantes, vous avez la possibilite de licencier des professeurs pour reduire vos couts 
-totaux.  
+Mais ne vous inquietez pas, l'Etat, la region et la ville vous versent une subvention de 3.5 millions par tour pour subvenir aux 
+besoins de votre IUT. Cependant, si vos depenses deviennent trop importantes, vous avez la possibilite de licencier des professeurs 
+pour reduire vos couts totaux.  
 
 Certaines de vos ressources seront debitees automatiquement a chaque fin de tour et comprennent :  
-- Argent : Salaire des professeurs, factures d'electricite et de gaz, ainsi que les impots.  
+- Argent : Salaire des professeurs, factures d'electricite et de gaz, ainsi que les impots, le tout pour un total de 5 millions par tour.
 - Etat general : Les eleves ne sont pas toujours exemplaires et peuvent endommager le materiel. Vous perdez ainsi 5% d'etat 
 general par batiment a chaque tour.  
 

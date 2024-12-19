@@ -39,7 +39,7 @@ offset_bottom = 807.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 70
 theme_override_styles/normal = SubResource("StyleBoxFlat_m3b82")
-text = "RESTART"
+text = "MANDAT SUIVANT"
 
 [node name="Label_FinMandat" type="Label" parent="Panel_Main"]
 layout_mode = 0
@@ -47,7 +47,7 @@ offset_top = 29.0
 offset_right = 1748.0
 offset_bottom = 183.0
 theme_override_font_sizes/font_size = 100
-text = "Fin de ton Mandat !"
+text = "Fin de ton mandat !"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -57,16 +57,16 @@ offset_top = 162.0
 offset_right = 1755.0
 offset_bottom = 250.0
 theme_override_font_sizes/font_size = 50
-text = "Recapitualtif : "
+text = "Récapitualtif : "
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Label_Argent" type="Label" parent="Panel_Main"]
 layout_mode = 0
 offset_left = 137.0
-offset_top = 258.0
+offset_top = 243.0
 offset_right = 1602.0
-offset_bottom = 340.0
+offset_bottom = 325.0
 theme_override_font_sizes/font_size = 50
 text = "Argent : "
 vertical_alignment = 1
@@ -74,31 +74,42 @@ vertical_alignment = 1
 [node name="Label_Reputation" type="Label" parent="Panel_Main"]
 layout_mode = 0
 offset_left = 137.0
-offset_top = 333.0
+offset_top = 317.0
 offset_right = 1576.0
-offset_bottom = 415.0
+offset_bottom = 399.0
 theme_override_font_sizes/font_size = 50
-text = "Reputation : "
+text = "Réputation : "
 vertical_alignment = 1
 
 [node name="Label_EtatGeneral" type="Label" parent="Panel_Main"]
 layout_mode = 0
 offset_left = 137.0
-offset_top = 417.0
+offset_top = 391.0
 offset_right = 1547.0
-offset_bottom = 499.0
+offset_bottom = 473.0
 theme_override_font_sizes/font_size = 50
-text = "Etat general : "
+text = "État général : "
 vertical_alignment = 1
 
 [node name="Label_TauxDeReussite" type="Label" parent="Panel_Main"]
 layout_mode = 0
 offset_left = 137.0
-offset_top = 513.0
+offset_top = 466.0
 offset_right = 1587.0
-offset_bottom = 595.0
+offset_bottom = 548.0
 theme_override_font_sizes/font_size = 50
 text = "Taux de réussite : "
 vertical_alignment = 1
+
+[node name="LabelBatDebloques" type="Label" parent="Panel_Main"]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 549.0
+offset_right = 1618.0
+offset_bottom = 631.0
+theme_override_font_sizes/font_size = 50
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
 
 [connection signal="pressed" from="Panel_Main/Button_Restart" to="." method="_on_button_restart_pressed"]

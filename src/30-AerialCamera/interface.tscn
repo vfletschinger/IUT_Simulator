@@ -1,8 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://do1a4ve8bakm0"]
+[gd_scene load_steps=7 format=3 uid="uid://do1a4ve8bakm0"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Interface.cs" id="1_sqivh"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Control.cs" id="2_5s87n"]
 [ext_resource type="Texture2D" uid="uid://6ek57qax5in5" path="res://30-AerialCamera/art/sprites/money-stack.svg" id="3_o3ep2"]
+[ext_resource type="Script" path="res://30-AerialCamera/scripts/timer.gd" id="4_3413w"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aehmn"]
 bg_color = Color(1, 0, 0, 0.996078)
@@ -82,14 +83,16 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_a27f2")
 
 [node name="Titre" type="Label" parent="Panel"]
 layout_mode = 0
-offset_left = -1.0
-offset_right = 505.0
-offset_bottom = 87.0
-theme_override_font_sizes/font_size = 25
+offset_left = 9.0
+offset_top = 12.0
+offset_right = 497.0
+offset_bottom = 77.0
+theme_override_font_sizes/font_size = 30
 text = "Informations sur le bâtiment
 "
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="Texte1" type="Label" parent="Panel"]
 layout_mode = 0
@@ -97,7 +100,7 @@ offset_left = 8.0
 offset_top = 81.0
 offset_right = 315.0
 offset_bottom = 174.0
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 22
 text = "1) Réputation"
 vertical_alignment = 1
 
@@ -107,7 +110,7 @@ offset_left = 8.0
 offset_top = 175.0
 offset_right = 314.0
 offset_bottom = 259.0
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 22
 text = "2) Etat général"
 vertical_alignment = 1
 
@@ -117,7 +120,7 @@ offset_left = 8.0
 offset_top = 258.0
 offset_right = 315.0
 offset_bottom = 346.0
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 22
 text = "3) Taux de réussite"
 vertical_alignment = 1
 
@@ -127,6 +130,7 @@ offset_left = 12.0
 offset_top = 151.0
 offset_right = 80.0
 offset_bottom = 200.0
+theme_override_font_sizes/font_size = 20
 text = "----"
 
 [node name="Eleves" type="Label" parent="Panel"]
@@ -135,14 +139,16 @@ offset_left = 8.0
 offset_top = 362.0
 offset_right = 177.0
 offset_bottom = 385.0
+theme_override_font_sizes/font_size = 22
 text = "Nombre d'élèves : ----"
 
 [node name="Enseignants" type="Label" parent="Panel"]
 layout_mode = 0
 offset_left = 8.0
-offset_top = 382.0
-offset_right = 222.0
-offset_bottom = 405.0
+offset_top = 392.0
+offset_right = 295.0
+offset_bottom = 423.0
+theme_override_font_sizes/font_size = 22
 text = "Nombre d'enseignants : ----"
 
 [node name="Taux" type="Label" parent="Panel"]
@@ -151,6 +157,7 @@ offset_left = 12.0
 offset_top = 325.0
 offset_right = 52.0
 offset_bottom = 348.0
+theme_override_font_sizes/font_size = 20
 text = "----"
 
 [node name="Etat" type="Label" parent="Panel"]
@@ -159,7 +166,18 @@ offset_left = 12.0
 offset_top = 247.0
 offset_right = 52.0
 offset_bottom = 270.0
+theme_override_font_sizes/font_size = 20
 text = "----"
+
+[node name="Rappel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 881.0
+offset_top = 50.0
+offset_right = 1646.0
+offset_bottom = 129.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+autowrap_mode = 3
 
 [node name="Button" type="Button" parent="."]
 layout_mode = 0
@@ -196,6 +214,9 @@ offset_right = 247.0
 offset_bottom = 788.0
 text = "----"
 autowrap_mode = 3
+
+[node name="Timer" type="Timer" parent="."]
+script = ExtResource("4_3413w")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

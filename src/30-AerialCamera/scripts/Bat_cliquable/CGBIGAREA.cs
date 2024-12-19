@@ -26,7 +26,7 @@ public partial class CGBIGAREA : Area3D
 	/// Les labels eleves et enseignants représentes les élèves et les enseignants du batiment actuel. 
 	/// </summary>
 	/// <value>
-	/// Les élèves ne peuvent pas être négatif et les enseignants ne peuvent pas être inférieur à 1 pour 35 élèves. 
+	/// Les élèves ne peuvent pas être négatif et les enseignants ne peuvent pas être inférieur à 1 pour 20 élèves. 
 	/// </value>
 	private Label eleves;
 	private Label enseignants;
@@ -76,26 +76,26 @@ public partial class CGBIGAREA : Area3D
 				_label2.Text = "1) Réputation des GC :";
 				_label3.Text = "2) État général du bâtiment GC :";
 				_label4.Text = "3) Taux de réussite des GC :";
-				rep.Text = global.reputation[1].ToString();
-				etat.Text = global.etat_general[1].ToString();
-				taux.Text = global.taux_reussite[1].ToString();
+				rep.Text = global.reputation[1].ToString() + " %";
+				etat.Text = global.etat_general[1].ToString() + " %";
+				taux.Text = global.taux_reussite[1].ToString() + " %";
 				eleves.Text = "Nombre d'élèves : " + global.eleves[1].ToString();
 				enseignants.Text = "Nombre d'enseignants : " + global.enseignants[1].ToString();
 				Button btn = GetNode<Button>("../../../Interface/Button");
 				if (btn != null){
-					btn.Text = "Renvoyer du personnel";
+					btn.Text = "Renvoyer du personnel,\n + 100 000€/an , - 3% de réputation";
 				}
 				Button btn2 = GetNode<Button>("../../../Interface/Button2");
 				if (btn2 != null){
-					btn2.Text = "Engager du personnel";
+					btn2.Text = "Engager du personnel,\n - 100 000€/an , + 3% de réputation";
 				}
 				Button btn3 = GetNode<Button>("../../../Interface/Button3");
 				if (btn3 != null){
-					btn3.Text = "Visite d'une infrastructure pour un TP";
+					btn3.Text = "Visite d'une infrastructure avec les premiers années,\n - 50 000€ , + 5% de réputation";
 				}
 				Button btn4 = GetNode<Button>("../../../Interface/Button4");
 				if (btn4 != null){
-					btn4.Text = "Réparer le bâtiment";
+					btn4.Text = "Réparer le bâtiment,\n - 8 000 000€ , + 30s% d'état général";
 				}
 			}
 		}
@@ -105,8 +105,8 @@ public partial class CGBIGAREA : Area3D
 	/// Change la couleur du curseur de la souris en vert lorsqu'elle entre dans la zone du batiment
 	/// </summary>
 	public void _on_mouse_entered()
-	 {
-			Input.SetCustomMouseCursor(ResourceLoader.Load<Texture2D>("res://30-AerialCamera/art/sprites/hand_point_green-removeedBG.png"));
+	{
+		Input.SetCustomMouseCursor(ResourceLoader.Load<Texture2D>("res://30-AerialCamera/art/sprites/hand_point_green-removeedBG.png"));
 	}
 
 	/// <summary>
@@ -114,6 +114,6 @@ public partial class CGBIGAREA : Area3D
 	/// </summary>
 	public void _on_mouse_exited()
 	{
-			Input.SetCustomMouseCursor(ResourceLoader.Load<Texture2D>("res://30-AerialCamera/art/sprites/hand_point.png"));
+		Input.SetCustomMouseCursor(ResourceLoader.Load<Texture2D>("res://30-AerialCamera/art/sprites/hand_point.png"));
 	}
 }
