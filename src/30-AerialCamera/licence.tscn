@@ -59,14 +59,14 @@ text = "Quitter"
 [node name="Paragraphe" type="Label" parent="Control/Panel_Main"]
 layout_mode = 0
 offset_left = 68.0
-offset_top = 158.0
+offset_top = 156.0
 offset_right = 1427.0
-offset_bottom = 653.0
+offset_bottom = 680.0
 theme_override_fonts/font = ExtResource("1_kvs28")
 theme_override_font_sizes/font_size = 20
 text = "MIT License :
 
-Copyright (c) 2024 Mina Pêcheux
+Copyright (c) 2024
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation 
 files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, 
@@ -80,6 +80,7 @@ COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER I
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-Cette Licence donne la liberte aux prochains utilisateurs de modifier ou partager le code afin d'etre plus accessible."
+La licence MIT permet de modifier, utiliser et partager librement le code, tout en conservant les mentions de copyright d'origine. 
+Elle garantit l'accessibilité et encourage la collaboration dans le domaine du logiciel libre et open source."
 
 [connection signal="pressed" from="Control/Panel_Main/ButtonExit" to="." method="_on_button_exit_pressed"]

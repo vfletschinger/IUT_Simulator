@@ -12,6 +12,9 @@ public partial class ButtonMenu : Button
         buttonMenu.Pressed += _on_pressed;
     }
 
+    /// <summary>
+    /// Appelle la fonction showMenu inclus dans global lorsque le bouton est pressed
+    /// </summary>
     private void _on_pressed()
     {
         Global global = (Global)GetNode("/root/Global");

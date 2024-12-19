@@ -3,17 +3,36 @@ using System;
 
 public partial class INFORMATIQUEAREA : Area3D
 {
+	/// <summary>
+	/// Les différents _labelX représentent le nom du batiment, ainsi que trois titres : réputation, état général et taux de réussite
+	/// </summary>
 	private Label _label1;
 	private Label _label2;
 	private Label _label3;
 	private Label _label4;
+	/// <summary>
+	/// Les différents rep, etat, taux représentent respectivement la réputation l'état général ainsi que le taux de réussite
+	/// </summary>
+	/// <value>
+	/// Les valeurs de ces labels sont comprises entre 0 et 100 pour simuler un pourcentage. 
+	/// </value>
 	private Label rep;
 	private Label etat;
 	private Label taux;
 
+
+	/// <summary>
+	/// Les labels eleves et enseignants représentes les élèves et les enseignants du batiment actuel. 
+	/// </summary>
+	/// <value>
+	/// Les élèves ne peuvent pas être négatif et les enseignants ne peuvent pas être inférieur à 1 pour 35 élèves. 
+	/// </value>
 	private Label eleves;
 	private Label enseignants;
 
+	/// <summary>
+	///  Instance globale du jeu permettant de partager des données et des paramètres entre les scènes.
+	/// </summary>
 	public Global global;
 
 	// Called when the node enters the scene tree for the first time.
@@ -36,6 +55,15 @@ public partial class INFORMATIQUEAREA : Area3D
 	{
 	}
 
+	/// <summary>
+	/// Gère les événements d'entrée (clics de souris) détectés sur un batiment
+	/// </summary>
+	/// <param name="camera">
+	/// Le nœud de la caméra associé à l'événement
+	/// </param>
+	/// <param name="event">
+	/// L'événement d'entrée détecté, ici clic de souris
+	/// </param>
 	private void _on_input_event(Node camera, InputEvent @event, Vector3 eventPosition, Vector3 normal, int shapeIdx)
 	{
 		if (@event is InputEventMouseButton mouseEvent && mouseEvent.Pressed)
@@ -72,12 +100,18 @@ public partial class INFORMATIQUEAREA : Area3D
 		}
 	}
 	
+	/// <summary>
+	/// Change la couleur du curseur de la souris en vert lorsqu'elle entre dans la zone du batiment
+	/// </summary>
 	public void _on_mouse_entered()
 	 {
 			GD.Print("mouse entered in INFO");
 			Input.SetCustomMouseCursor(ResourceLoader.Load<Texture2D>("res://30-AerialCamera/art/sprites/hand_point_green-removeedBG.png"));
 	}
 
+	/// <summary>
+	/// Remet la couleur du curseur de la souris en blanc lorsqu'elle quitte la zone du batiment
+	/// </summary>
 	public void _on_mouse_exited()
 	{
 			GD.Print("mouse exited in INFO");

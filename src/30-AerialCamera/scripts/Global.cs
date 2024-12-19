@@ -2,8 +2,12 @@ using Godot;
 using System;
 using System.Collections.Generic;
 
+/// <summary>
+/// Classe globale utilisée pour gérer les paramètres, scènes et les dfférentes données partagées dans le jeu
+/// </summary>
 public partial class Global : Node
 {
+    // Scènes préchargées pour un accès rapide
     private PackedScene menuScenePacked;
     private PackedScene paramScenePacked;
     private PackedScene infoScenePacked; 
@@ -12,6 +16,8 @@ public partial class Global : Node
     private PackedScene explication2ScenePacked; 
     private PackedScene explication3ScenePacked; 
     private PackedScene licenceScenePacked; 
+
+    // Instances des scènes pour gérer leur état dans le jeu
     private Node menuInstance;
     private Node paramInstance;
     private Node infoInstance; 
@@ -21,23 +27,24 @@ public partial class Global : Node
     private Node explication3Instance;
     private Node licenceInstance;
 
+    // Différentes données globales du jeu
     public int[] eleves = {98,103,101,112,90};
     public int[] enseignants = {30,25,23,35,28};
     public int[] reputation = {45,60,48,73,51};
     public int[] etat_general = {30,40,32,42,48};
     public int[] taux_reussite = {70,66,62,79,75};
-    public int gain = 0;
+    public int gain = 0; // Gain accumulé durant le tour actuel 
+    public int startLVL_eleves = 0; // Nombre initial d'élèves
+    public int startLVL_money = 0; // Argent initial
 
-    public int startLVL_eleves = 0;
-    public int startLVL_money = 0;
-
+    // Valeurs par défaut pour les jauges
     public int startLVL_reputation = 50;
     public int startLVL_etat_general = 50;
     public int startLVL_taux_reussite = 50;
-    public int sonValue; 
-    private int niveau;
+    public int sonValue; // Volume de la musique 
+    private int niveau; // Niveau actuel du jeu
 
-    public float currentMoney = 0;
+    public float currentMoney = 0; 
 	public float targetMoney = 50000;
 
 	// Called when the node enters the scene tree for the first time.
@@ -61,6 +68,9 @@ public partial class Global : Node
 	{
 	}
 
+    /// <summary>
+    /// Affiche le menu si il n'est pas déjà instancié.
+    /// </summary>
     public void ShowMenu()
     {
         if (menuInstance == null)
@@ -70,6 +80,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Affiche les paramètres si ils ne sont pas déjà instanciés.
+    /// </summary>
     public void ShowParam()
     {
         if (paramInstance == null)
@@ -79,6 +92,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Affiche les informations du niveau passé si elles ne sont pas déjà instanciées.
+    /// </summary>
     public void showInformationNiveau()
     {
         if (infoInstance == null)
@@ -89,6 +105,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Affiche les informations de la partie en fin de jeu si elles ne sont pas déjà instanciées.
+    /// </summary>
     public void showInformationEnd()
     {
         if (recapEndInstance == null)
@@ -98,6 +117,10 @@ public partial class Global : Node
         }
     }
 
+
+    /// <summary>
+    /// Affiche la première partie des explication si elle n'est pas déjà instanciée.
+    /// </summary>
     public void showExplication1()
     {
         if (explication1Instance == null)
@@ -107,6 +130,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Affiche la deuxième partie des explication si elle n'est pas déjà instanciée.
+    /// </summary>
     public void showExplication2()
     {
         if (explication2Instance == null)
@@ -116,6 +142,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Affiche la troisième partie des explication si elle n'est pas déjà instanciée.
+    /// </summary>
     public void showExplication3()
     {
         if (explication3Instance == null)
@@ -125,6 +154,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Affiche la licence si elle n'est pas déjà instanciée.
+    /// </summary>
     public void showLicence()
     {
         if (licenceInstance == null)
@@ -136,6 +168,12 @@ public partial class Global : Node
 
 
 
+
+
+
+    /// <summary>
+    /// Supprime la scène du menu du menu principal si elle est instanciée.
+    /// </summary>
     public void HideMenu()
     {
         if (menuInstance != null)
@@ -145,6 +183,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Supprime la scène des paramètres du menu principal si elle est instanciée.
+    /// </summary>
     public void HideParametres()
     {
         if (paramInstance != null)
@@ -154,6 +195,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Supprime la scène des information du dernier niveau du menu principal si elle est instanciée.
+    /// </summary>
     public void HideInformationNiveau()
     {
         if (infoInstance != null)
@@ -163,6 +207,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Supprime la scène des informations de la partie du menu principal si elle est instanciée.
+    /// </summary>
     public void HideInformationEnd()
     {
         if (recapEndInstance != null)
@@ -172,6 +219,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Supprime la scène de la première aprtie des explications du menu principal si elle est instanciée.
+    /// </summary>
     public void HideExplication1()
     {
         if (explication1Instance != null)
@@ -181,6 +231,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Supprime la scène de la deuxième partie des explications du menu principal si elle est instanciée.
+    /// </summary>
     public void HideExplication2()
     {
         if (explication2Instance != null)
@@ -190,6 +243,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Supprime la scène de la troisème partie des explications du menu principal si elle est instanciée.
+    /// </summary>
     public void HideExplication3()
     {
         if (explication3Instance != null)
@@ -199,6 +255,9 @@ public partial class Global : Node
         }
     }
 
+    /// <summary>
+    /// Supprime la scène de la licence du menu principal si elle est instanciée.
+    /// </summary>
     public void HideLicence()
     {
         if (licenceInstance != null)
@@ -212,7 +271,9 @@ public partial class Global : Node
 
 
 
-
+    /// <summary>
+    /// Réduit l'état général des bâtiments à chaque tour.
+    /// </summary>
     public void diminueEtatGeneral(){
         for (int i = 0; i< niveau; i++){
             etat_general[i]-=5;
@@ -222,6 +283,8 @@ public partial class Global : Node
         }
     }
 
+
+    // Méthodes pour définir ou récupérer des valeurs globales
     public void setNiveau(int niv){
         niveau = niv; 
     }

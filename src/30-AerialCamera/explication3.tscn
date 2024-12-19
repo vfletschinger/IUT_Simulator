@@ -70,7 +70,7 @@ offset_right = 1572.0
 offset_bottom = 700.0
 theme_override_font_sizes/font_size = 20
 text = "Ceci sont les jauges generales de tout votre IUT, elles seront mises a jour a chaque debut de niveau, ce sont les moyennes de tous 
-vos batiments
+vos batiments debloques. Code couleur : rouge ( < 50% ) / bleu ( > 50 % ; < 75% ) / vert ( > 75% ).
 
                          Appuyez sur ce bouton afin de passer au tour suivant, tous les trois clics vous passez au niveau suivant, 
                          MAIS n'oubliez pas, a chaque clic votre argent et l'etat de vos batiments diminuent. 
