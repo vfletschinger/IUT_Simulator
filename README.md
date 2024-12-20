@@ -6,7 +6,7 @@ Dans le cadre de notre deuxième année de BUT Informatique à l'IUT Robert Schu
 Les enjeux du projet incluent la conception d’un jeu à la fois amusant et instructif, tout en respectant les contraintes de temps et inspiré du cahier des charges de la promotion précédente.
 
 ## Description
-Pour représenter le travail du directeur de l'IUT, nous avons décidé de développer une application de gestion qui simule le travail quotidien du directeur (gestion des ressources, des bâtiments, des étudiants et enseignants) où le joueur a pour objectif d'effectuer les meilleures décisions en fonction de l'argent qui est à sa disposition. Le jeu se déroule en 15 tours avec 5 niveaux de difficulté croissants (on commence par gérer un seul bâtiment, puis deux, ...) : on a donc 3 tours par niveau.
+Pour représenter le travail du directeur de l'IUT, nous avons décidé de développer une application de gestion qui simule le travail quotidien du directeur (gestion des ressources, des bâtiments, des étudiants et enseignants) où le joueur a pour objectif d'effectuer les meilleures décisions en fonction de l'argent qui est à sa disposition. Le jeu se déroule en 15 tours avec 3 niveaux de difficulté croissants (on commence par gérer un seul bâtiment, puis trois et enfin 5) : on a donc 5 tours par niveau.
 
 ## Capture d'écran
 Voici une capture d'écran pour vous donner un aperçu :
