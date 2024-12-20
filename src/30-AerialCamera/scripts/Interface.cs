@@ -276,7 +276,7 @@ public partial class Interface : Control
 			if (global.etat_general[0] <= 60){
 				global.etat_general[0] = global.etat_general[0] + 40;
 				global.reputation[0] = global.reputation[0] + 10;
-				global.targetMoney -= 7000000;
+				global.targetMoney -= 5000000;
 			}
 			else{
 				labelRappel.Text = "Votre bâtiment et en assez bon état !";
@@ -289,7 +289,7 @@ public partial class Interface : Control
 			if (global.etat_general[3] <= 60){
 				global.etat_general[3] = global.etat_general[3] + 40;
 				global.reputation[3] = global.reputation[3] + 10;
-				global.targetMoney -= 5000000;
+				global.targetMoney -= 3000000;
 			}
 			else{
 				labelRappel.Text = "Votre bâtiment et en assez bon état !";
@@ -302,7 +302,7 @@ public partial class Interface : Control
 			if (global.etat_general[2] <= 60){
 				global.etat_general[2] = global.etat_general[2] + 40;
 				global.reputation[2] = global.reputation[2] + 10;
-				global.targetMoney -= 10000000;
+				global.targetMoney -= 8000000;
 			}
 			else{
 				labelRappel.Text = "Votre bâtiment et en assez bon état !";
@@ -315,7 +315,7 @@ public partial class Interface : Control
 			if (global.etat_general[1] <= 60){
 				global.etat_general[1] = global.etat_general[1] + 40;
 				global.reputation[1] = global.reputation[1] + 10;
-				global.targetMoney -= 8000000;
+				global.targetMoney -= 6000000;
 			}
 			else{
 				labelRappel.Text = "Votre bâtiment et en assez bon état !";
@@ -328,7 +328,7 @@ public partial class Interface : Control
 			if (global.etat_general[4] <= 60){
 				global.etat_general[4] = global.etat_general[4] + 40;
 				global.reputation[4] = global.reputation[4] + 10;
-				global.targetMoney -= 7000000;
+				global.targetMoney -= 5000000;
 			}
 			else{
 				labelRappel.Text = "Votre bâtiment et en assez bon état !";

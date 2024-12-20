@@ -17,10 +17,8 @@ public partial class pgbRep : TextureProgressBar
 	///</summary>
 	public override void _Process(double delta)
 	{
-		if(global.getNiveau() != niveau){
-			niveau = global.getNiveau();
-			this.Value = global.getMoyenneEtat();
-		}
+		niveau = global.getNiveau();
+		this.Value = global.getMoyenneReputation();
 		updateColor();
 	}
 

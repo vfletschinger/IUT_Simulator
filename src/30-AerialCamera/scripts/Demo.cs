@@ -21,7 +21,7 @@ public partial class Demo : Node3D
 	/// <value>
 	/// Valeur entière positive.
 	/// </value>
-	private int tour = 1;
+	private int tour = 0;
 
 	/// <summary>
 	/// Niveau actuel.
@@ -29,7 +29,7 @@ public partial class Demo : Node3D
 	/// <value>
 	/// Valeur entière positive.
 	/// </value>
-	private int niveau = 1;
+	private int niveau = 0;
 
 	/// <summary>
 	/// Niveau actuel du mandat.
@@ -70,6 +70,7 @@ public partial class Demo : Node3D
 
 		// Met à jour l'interactivité des bâtiments.
 		UpdateBuildingInteractivity();
+		global.setNiveau(niveau);
 	}
 
 	/// <summary>
@@ -130,7 +131,7 @@ public partial class Demo : Node3D
 
 	private int getTour(){
 		if (tour <= 15){
-			return tour % 5;
+			return tour % 5 + 1;
 		} 
 		else {
 			return tour; 
@@ -146,9 +147,9 @@ public partial class Demo : Node3D
 	/// </returns>
 	private int getNiveau(int niv)
 	{
-		if (tour >= 1 && tour <= 5) return 1;
-		if (tour >= 6 && tour <= 10) return 2;
-		if (tour >= 11 && tour <= 15) return 3;
+		if (tour >= 0 && tour <= 4) return 1;
+		if (tour >= 5 && tour <= 9) return 2;
+		if (tour >= 10 && tour <= 14) return 3;
 		return niv; 
 
 	}
@@ -193,8 +194,7 @@ public partial class Demo : Node3D
 	public void _on_next_tour_pressed()
 	{
 		Global global = (Global)GetNode("/root/Global");
-		int OLD_NV = niveau;
-        if (tour == 5 || tour == 10 || tour == 15){
+        if (tour == 4 || tour == 9 || tour == 14){
 			batUnlock += 2; 
 			if (batUnlock > 5){
 				batUnlock = 5;

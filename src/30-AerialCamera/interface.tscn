@@ -1,9 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://do1a4ve8bakm0"]
+[gd_scene load_steps=6 format=3 uid="uid://do1a4ve8bakm0"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Interface.cs" id="1_sqivh"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Control.cs" id="2_5s87n"]
 [ext_resource type="Texture2D" uid="uid://6ek57qax5in5" path="res://30-AerialCamera/art/sprites/money-stack.svg" id="3_o3ep2"]
-[ext_resource type="Script" path="res://30-AerialCamera/scripts/timer.gd" id="4_3413w"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aehmn"]
 bg_color = Color(1, 0, 0, 0.996078)
@@ -216,7 +215,6 @@ text = "----"
 autowrap_mode = 3
 
 [node name="Timer" type="Timer" parent="."]
-script = ExtResource("4_3413w")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

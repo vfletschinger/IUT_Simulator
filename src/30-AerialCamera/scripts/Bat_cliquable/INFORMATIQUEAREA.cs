@@ -94,7 +94,7 @@ public partial class INFORMATIQUEAREA : Area3D
 				}
 				Button btn4 = GetNode<Button>("../../../Interface/Button4");
 				if (btn4 != null){
-					btn4.Text = "Réparer le bâtiment,\n - 7 000 000€ , + 30% d'état général";
+					btn4.Text = "Réparer le bâtiment,\n - 5 000 000€ , + 30% d'état général";
 				}
 			}
 		}

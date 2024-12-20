@@ -95,7 +95,7 @@ public partial class CGBIGAREA : Area3D
 				}
 				Button btn4 = GetNode<Button>("../../../Interface/Button4");
 				if (btn4 != null){
-					btn4.Text = "Réparer le bâtiment,\n - 8 000 000€ , + 30s% d'état général";
+					btn4.Text = "Réparer le bâtiment,\n - 6 000 000€ , + 30s% d'état général";
 				}
 			}
 		}
