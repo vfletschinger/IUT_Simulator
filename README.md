@@ -16,33 +16,18 @@ Voici une capture d'écran pour vous donner un aperçu :
 ## Téléchargement
 Vous pouvez télécharger le projet à partir des liens suivants :
 
-- **Version stable** : [Lien vers la version stable](#)
-- **Version de développement** : [Lien vers la version de développement](#)
+- **Version Windows** : [Télécharger sur Windows](download/Windows/)
+- **Version MacOS** : [Télécharger sur MacOS](download/MacOS/)
+- **Version Linux** : [Télécharger sur Linux](download/Linux/)
 
-## Instructions d'installation
-Pour installer le projet, suivez ces étapes :
+## Instructions d'installation et de lancement
+Pour installer et lancer le projet, suivez ces étapes :
 
-1. Clonez le dépôt :
-   ```bash
-   git clone [URL_DU_DEPOT]
-   ```
-2. Accédez au dossier du projet :
-   ```bash
-   cd [Nom_du_dossier]
-   ```
-3. Installez les dépendances nécessaires :
-   ```bash
-   [Commande d'installation, par exemple `npm install` ou `pip install -r requirements.txt`]
-   ```
+1. Cliquez sur un des liens ci-dessus correspondant à votre système d'exploitation pour vous rendre dans le dossier où se trouve le projet 
 
-## Instructions de lancement
-Pour lancer le projet, utilisez la commande suivante :
+2. Téléchargez le dossier courant en cliquant sur "Code" et téléchargez-le en .zip ou .tar
 
-```bash
-[Commande_de_lancement]
-```
-
-> **Remarque** : Ajoutez ici toute configuration préalable nécessaire (variables d'environnement, fichiers de configuration, etc.).
+3. Décompressez-le et lancez l'exécutable
 
 ## Auteurs
 - Valentin FLETSCHINGER
