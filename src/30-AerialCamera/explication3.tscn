@@ -1,11 +1,11 @@
 [gd_scene load_steps=9 format=3 uid="uid://drmpebte0v52a"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Explication3.cs" id="1_5t2l3"]
-[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_7a8q4"]
-[ext_resource type="Texture2D" uid="uid://d10idnpst78sh" path="res://30-AerialCamera/art/sprites/barre_de_prog.png" id="4_ax63w"]
-[ext_resource type="Texture2D" uid="uid://c48b6vj0krhbm" path="res://30-AerialCamera/art/sprites/boutontkt.png" id="5_cm5ip"]
-[ext_resource type="Texture2D" uid="uid://cf05iot7qsvww" path="res://30-AerialCamera/art/sprites/hand_point_green-removeedBG.png" id="6_j0v15"]
-[ext_resource type="Texture2D" uid="uid://b5q66qw7w8c5k" path="res://30-AerialCamera/art/sprites/hand_point.png" id="7_pcjbm"]
+[ext_resource type="FontFile" uid="uid://3bg12jwjmcot" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_7a8q4"]
+[ext_resource type="Texture2D" uid="uid://ljputu1pveix" path="res://30-AerialCamera/art/sprites/barre_de_prog.png" id="4_ax63w"]
+[ext_resource type="Texture2D" uid="uid://1c3s3o32hd5g" path="res://30-AerialCamera/art/sprites/boutontkt.png" id="5_cm5ip"]
+[ext_resource type="Texture2D" uid="uid://bumutwmtlihuy" path="res://30-AerialCamera/art/sprites/hand_point_green-removeedBG.png" id="6_j0v15"]
+[ext_resource type="Texture2D" uid="uid://jlarh53g2hw8" path="res://30-AerialCamera/art/sprites/hand_point.png" id="7_pcjbm"]
 
 [sub_resource type="Theme" id="Theme_wfvja"]
 default_font = ExtResource("1_7a8q4")

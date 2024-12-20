@@ -12,6 +12,7 @@ public partial class Interface : Control
 	private Label labelRappel;
 	public Global global;
 	private int tempsRappel = 0; 
+	private AudioStreamPlayer jackpot;
 
 	
 
@@ -25,6 +26,7 @@ public partial class Interface : Control
 		eleves = GetNode<Label>("Panel/Eleves");
 		enseignants = GetNode<Label>("Panel/Enseignants");
 		labelRappel = GetNode<Label>("Panel/Rappel");
+		jackpot = GetNode<AudioStreamPlayer>("Jackpot");
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -209,6 +211,7 @@ public partial class Interface : Control
 		_label1 = GetNode<Label>("Panel/Titre");
 		if (_label1.Text  == "Bâtiment Informatique !"){
 			if (global.reputation[0] < 95){
+				jackpot.Play();
 				global.reputation[0] = global.reputation[0] + 5;
 				global.targetMoney -= 50000;
 			}
@@ -221,6 +224,7 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Techniques de Commercialisation !"){
 			if (global.reputation[3] < 95){
+				jackpot.Play();
 				global.reputation[3] = global.reputation[0] + 5;
 				global.targetMoney -= 50000;
 			}
@@ -233,6 +237,7 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Information et Communication !"){
 			if (global.reputation[2] < 95){
+				jackpot.Play();
 				global.reputation[2] = global.reputation[0] + 5;
 				global.targetMoney -= 50000;
 			}
@@ -245,6 +250,7 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Génie Civil !"){
 			if (global.reputation[1] < 95){
+				jackpot.Play();
 				global.reputation[1] = global.reputation[0] + 5;
 				global.targetMoney -= 50000;
 			}
@@ -257,6 +263,7 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Chimie !"){
 			if (global.reputation[4] < 95){
+				jackpot.Play();
 				global.reputation[4] = global.reputation[0] + 5;
 				global.targetMoney -= 50000;
 			}
@@ -274,12 +281,13 @@ public partial class Interface : Control
 		_label1 = GetNode<Label>("Panel/Titre");
 		if (_label1.Text  == "Bâtiment Informatique !"){
 			if (global.etat_general[0] <= 60){
+				jackpot.Play();
 				global.etat_general[0] = global.etat_general[0] + 40;
 				global.reputation[0] = global.reputation[0] + 10;
 				global.targetMoney -= 5000000;
 			}
 			else{
-				labelRappel.Text = "Votre bâtiment et en assez bon état !";
+				labelRappel.Text = "Votre bâtiment est en assez bon état !";
 			}
 			rep.Text = global.reputation[0].ToString() + " %";
 			etat.Text = global.etat_general[0].ToString() + " %";
@@ -287,12 +295,13 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Techniques de Commercialisation !"){
 			if (global.etat_general[3] <= 60){
+				jackpot.Play();
 				global.etat_general[3] = global.etat_general[3] + 40;
 				global.reputation[3] = global.reputation[3] + 10;
 				global.targetMoney -= 3000000;
 			}
 			else{
-				labelRappel.Text = "Votre bâtiment et en assez bon état !";
+				labelRappel.Text = "Votre bâtiment est en assez bon état !";
 			}
 			rep.Text = global.reputation[3].ToString() + " %";
 			etat.Text = global.etat_general[3].ToString() + " %";
@@ -300,12 +309,13 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Information et Communication !"){
 			if (global.etat_general[2] <= 60){
+				jackpot.Play();
 				global.etat_general[2] = global.etat_general[2] + 40;
 				global.reputation[2] = global.reputation[2] + 10;
 				global.targetMoney -= 8000000;
 			}
 			else{
-				labelRappel.Text = "Votre bâtiment et en assez bon état !";
+				labelRappel.Text = "Votre bâtiment est en assez bon état !";
 			}
 			rep.Text = global.reputation[2].ToString() + " %";
 			etat.Text = global.etat_general[2].ToString() + " %";
@@ -313,12 +323,13 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Génie Civil !"){
 			if (global.etat_general[1] <= 60){
+				jackpot.Play();
 				global.etat_general[1] = global.etat_general[1] + 40;
 				global.reputation[1] = global.reputation[1] + 10;
 				global.targetMoney -= 6000000;
 			}
 			else{
-				labelRappel.Text = "Votre bâtiment et en assez bon état !";
+				labelRappel.Text = "Votre bâtiment est en assez bon état !";
 			}
 			rep.Text = global.reputation[1].ToString() + " %";
 			etat.Text = global.etat_general[1].ToString() + " %";
@@ -326,12 +337,13 @@ public partial class Interface : Control
 		}
 		else if (_label1.Text  == "Bâtiment Chimie !"){
 			if (global.etat_general[4] <= 60){
+				jackpot.Play();
 				global.etat_general[4] = global.etat_general[4] + 40;
 				global.reputation[4] = global.reputation[4] + 10;
 				global.targetMoney -= 5000000;
 			}
 			else{
-				labelRappel.Text = "Votre bâtiment et en assez bon état !";
+				labelRappel.Text = "Votre bâtiment est en assez bon état !";
 			}
 			rep.Text = global.reputation[4].ToString() + " %";
 			etat.Text = global.etat_general[4].ToString() + " %";

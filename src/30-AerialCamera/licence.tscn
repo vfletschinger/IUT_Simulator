@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://be7nbny3xhak0"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Licence.cs" id="1_4qew8"]
-[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_kvs28"]
+[ext_resource type="FontFile" uid="uid://3bg12jwjmcot" path="res://30-AerialCamera/art/font/Hansip.ttf" id="1_kvs28"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eaka7"]
 bg_color = Color(0, 0.368627, 0.329412, 1)

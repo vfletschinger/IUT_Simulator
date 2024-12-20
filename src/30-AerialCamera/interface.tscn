@@ -1,8 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://do1a4ve8bakm0"]
+[gd_scene load_steps=7 format=3 uid="uid://do1a4ve8bakm0"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Interface.cs" id="1_sqivh"]
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Control.cs" id="2_5s87n"]
-[ext_resource type="Texture2D" uid="uid://6ek57qax5in5" path="res://30-AerialCamera/art/sprites/money-stack.svg" id="3_o3ep2"]
+[ext_resource type="Texture2D" uid="uid://cloc7kqudyyej" path="res://30-AerialCamera/art/sprites/money-stack.svg" id="3_o3ep2"]
+[ext_resource type="AudioStream" uid="uid://f73o20pq24k3" path="res://30-AerialCamera/son/jackpot.mp3" id="4_irx7t"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aehmn"]
 bg_color = Color(1, 0, 0, 0.996078)
@@ -214,7 +215,8 @@ offset_bottom = 788.0
 text = "----"
 autowrap_mode = 3
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Jackpot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_irx7t")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

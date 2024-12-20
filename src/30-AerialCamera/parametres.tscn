@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://c8rnbuujxq4ug"]
 
 [ext_resource type="Script" path="res://30-AerialCamera/scripts/Parametres.cs" id="1_djtc7"]
-[ext_resource type="FontFile" uid="uid://bt5743gb108bu" path="res://30-AerialCamera/art/font/Hansip.ttf" id="2_0x0vs"]
+[ext_resource type="FontFile" uid="uid://3bg12jwjmcot" path="res://30-AerialCamera/art/font/Hansip.ttf" id="2_0x0vs"]
 
 [sub_resource type="Theme" id="Theme_rvl02"]
 default_font = ExtResource("2_0x0vs")
