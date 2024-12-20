@@ -1,10 +1,11 @@
 var indexSectionsWithContent =
 {
-  0: "_abcdeghilmpst",
-  1: "abcdegilmps",
-  2: "t",
-  3: "_dhs",
-  4: "g"
+  0: "_abcdeghilmnoprst",
+  1: "abcdegilmprs",
+  2: "mt",
+  3: "_adhnrs",
+  4: "g",
+  5: "npt"
 };
 
 var indexSectionNames =
@@ -13,15 +14,17 @@ var indexSectionNames =
   1: "classes",
   2: "namespaces",
   3: "functions",
-  4: "variables"
+  4: "variables",
+  5: "pages"
 };
 
 var indexSectionLabels =
 {
-  0: "Tout",
+  0: "All",
   1: "Classes",
-  2: "Espaces de nommage",
-  3: "Fonctions",
-  4: "Variables"
+  2: "Namespaces",
+  3: "Functions",
+  4: "Variables",
+  5: "Pages"
 };
 

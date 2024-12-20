@@ -1,34 +1,99 @@
-\doxysection{Référence de la classe Control}
+\doxysection{Control Class Reference}
 \hypertarget{class_control}{}\label{class_control}\index{Control@{Control}}
-Graphe d\textquotesingle{}héritage de Control\+:\begin{figure}[H]
+
+
+Script lié au Nœud \doxylink{class_control}{Control} du panneau affichage de l\textquotesingle{}argent.  
+
+
+Inheritance diagram for Control\+:\begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[height=2.000000cm]{class_control}
 \end{center}
 \end{figure}
-\doxysubsubsection*{Fonctions membres publiques}
+\doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{class_control_aa9714f0aefbfee13784cb8464c0492a4}\label{class_control_aa9714f0aefbfee13784cb8464c0492a4} 
 override void {\bfseries \+\_\+\+Ready} ()
-\item 
-\Hypertarget{class_control_aa84a6d334abaf9360cd8d51c2961041d}\label{class_control_aa84a6d334abaf9360cd8d51c2961041d} 
-override void {\bfseries \+\_\+\+Process} (double delta)
-\item 
-\Hypertarget{class_control_aeca780481229eb4ccb29ad0c1bc860ef}\label{class_control_aeca780481229eb4ccb29ad0c1bc860ef} 
-void {\bfseries Add\+Money} (float amount)
-\item 
-\Hypertarget{class_control_a90cd31925eb47c0ca512c5b047309138}\label{class_control_a90cd31925eb47c0ca512c5b047309138} 
-void {\bfseries Remove\+Money} (float amount)
-\end{DoxyCompactItemize}
-\doxysubsubsection*{Attributs publics}
+\begin{DoxyCompactList}\small\item\em Méthode appelée lorsque le nœud entre dans l\textquotesingle{}arbre de scène pour la première fois. \end{DoxyCompactList}\item 
+override void \mbox{\hyperlink{class_control_aa84a6d334abaf9360cd8d51c2961041d}{\+\_\+\+Process}} (double delta)
+\begin{DoxyCompactList}\small\item\em Méthode appelée à chaque frame. \textquotesingle{}delta\textquotesingle{} est le temps écoulé depuis la frame précédente. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_control_aeca780481229eb4ccb29ad0c1bc860ef}{Add\+Money}} (float amount)
+\begin{DoxyCompactList}\small\item\em Ajoute de l\textquotesingle{}argent à la cible. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_control_a90cd31925eb47c0ca512c5b047309138}{Remove\+Money}} (float amount)
+\begin{DoxyCompactList}\small\item\em Retire de l\textquotesingle{}argent de la cible. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{class_control_a326a6dd94463380ff2753ec812ae6b88}\label{class_control_a326a6dd94463380ff2753ec812ae6b88} 
-\mbox{\hyperlink{class_global}{Global}} {\bfseries global}
-\end{DoxyCompactItemize}
+\mbox{\hyperlink{class_global}{Global}} \mbox{\hyperlink{class_control_a326a6dd94463380ff2753ec812ae6b88}{global}}
+\begin{DoxyCompactList}\small\item\em Référence au nœud global. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
-La documentation de cette classe a été générée à partir du fichier suivant \+:\begin{DoxyCompactItemize}
+\doxysubsection{Detailed Description}
+Script lié au Nœud \doxylink{class_control}{Control} du panneau affichage de l\textquotesingle{}argent. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_control_aa84a6d334abaf9360cd8d51c2961041d}\index{Control@{Control}!\_Process@{\_Process}}
+\index{\_Process@{\_Process}!Control@{Control}}
+\doxysubsubsection{\texorpdfstring{\_Process()}{\_Process()}}
+{\footnotesize\ttfamily \label{class_control_aa84a6d334abaf9360cd8d51c2961041d} 
+override void Control.\+\_\+\+Process (\begin{DoxyParamCaption}\item[{double}]{delta}{}\end{DoxyParamCaption})}
+
+
+
+Méthode appelée à chaque frame. \textquotesingle{}delta\textquotesingle{} est le temps écoulé depuis la frame précédente. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta} & Temps écoulé depuis la frame précédente. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_control_aeca780481229eb4ccb29ad0c1bc860ef}\index{Control@{Control}!AddMoney@{AddMoney}}
+\index{AddMoney@{AddMoney}!Control@{Control}}
+\doxysubsubsection{\texorpdfstring{AddMoney()}{AddMoney()}}
+{\footnotesize\ttfamily \label{class_control_aeca780481229eb4ccb29ad0c1bc860ef} 
+void Control.\+Add\+Money (\begin{DoxyParamCaption}\item[{float}]{amount}{}\end{DoxyParamCaption})}
+
+
+
+Ajoute de l\textquotesingle{}argent à la cible. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em amount} & Montant à ajouter. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_control_a90cd31925eb47c0ca512c5b047309138}\index{Control@{Control}!RemoveMoney@{RemoveMoney}}
+\index{RemoveMoney@{RemoveMoney}!Control@{Control}}
+\doxysubsubsection{\texorpdfstring{RemoveMoney()}{RemoveMoney()}}
+{\footnotesize\ttfamily \label{class_control_a90cd31925eb47c0ca512c5b047309138} 
+void Control.\+Remove\+Money (\begin{DoxyParamCaption}\item[{float}]{amount}{}\end{DoxyParamCaption})}
+
+
+
+Retire de l\textquotesingle{}argent de la cible. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em amount} & Montant à retirer. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_control_a326a6dd94463380ff2753ec812ae6b88}\index{Control@{Control}!global@{global}}
+\index{global@{global}!Control@{Control}}
+\doxysubsubsection{\texorpdfstring{global}{global}}
+{\footnotesize\ttfamily \label{class_control_a326a6dd94463380ff2753ec812ae6b88} 
+\mbox{\hyperlink{class_global}{Global}} Control.\+global}
+
+
+
+Référence au nœud global. 
+
+Instance de \doxylink{class_global}{Global}. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
 C\+:/\+Users/valfl/\+Desktop/src/30-\/\+Aerial\+Camera/scripts/Control.\+cs\end{DoxyCompactItemize}

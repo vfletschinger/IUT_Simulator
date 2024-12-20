@@ -1,11 +1,11 @@
 var searchData=
 [
-  ['showexplication1_0',['showExplication1',['../class_global.html#ae88e2f6c2d546c2677a5c03d130179f9',1,'Global']]],
-  ['showexplication2_1',['showExplication2',['../class_global.html#ac96f0b8707036c16dc8002b416af1215',1,'Global']]],
-  ['showexplication3_2',['showExplication3',['../class_global.html#a1e2eb8cd4c864ced55d5c60b61949e9e',1,'Global']]],
-  ['showinformationend_3',['showInformationEnd',['../class_global.html#a1dbc6a4ae077289feeedb4b1e9efe435',1,'Global']]],
-  ['showinformationniveau_4',['showInformationNiveau',['../class_global.html#ab7e1162f57bf5140be1220cf221f037d',1,'Global']]],
-  ['showlicence_5',['showLicence',['../class_global.html#a2a4809f7b64c971628ce28f4ff415673',1,'Global']]],
-  ['showmenu_6',['ShowMenu',['../class_global.html#a661565600d9ffebd5d425411d8a69705',1,'Global']]],
-  ['showparam_7',['ShowParam',['../class_global.html#a70a9815b43ef2890ee27c7a0465ea385',1,'Global']]]
+  ['hideexplication1_0',['HideExplication1',['../class_global.html#a1ba0064916331ed0f0805f35b494bfee',1,'Global']]],
+  ['hideexplication2_1',['HideExplication2',['../class_global.html#a15622ecd56105ce931a4bcff4de6ca19',1,'Global']]],
+  ['hideexplication3_2',['HideExplication3',['../class_global.html#a28d5e55b3226c47b5d355fdfd809cc39',1,'Global']]],
+  ['hideinformationend_3',['HideInformationEnd',['../class_global.html#a80822435ee1e19d809ccfe25021bedc7',1,'Global']]],
+  ['hideinformationniveau_4',['HideInformationNiveau',['../class_global.html#a729358920aa3d49a889ec75c2b465d09',1,'Global']]],
+  ['hidelicence_5',['HideLicence',['../class_global.html#a66cdb3e255a3ade2a9f783f75566299d',1,'Global']]],
+  ['hidemenu_6',['HideMenu',['../class_global.html#a277ebbfb47dd15150a4ed6fb01302309',1,'Global']]],
+  ['hideparametres_7',['HideParametres',['../class_global.html#a92745930e5b59c02b22fd8b615f491e2',1,'Global']]]
 ];

@@ -1,17 +1,17 @@
-\doxysection{Référence de la classe Global}
+\doxysection{Global Class Reference}
 \hypertarget{class_global}{}\label{class_global}\index{Global@{Global}}
 
 
 Classe globale utilisée pour gérer les paramètres, scènes et les dfférentes données partagées dans le jeu.  
 
 
-Graphe d\textquotesingle{}héritage de Global\+:\begin{figure}[H]
+Inheritance diagram for Global\+:\begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[height=2.000000cm]{class_global}
 \end{center}
 \end{figure}
-\doxysubsubsection*{Fonctions membres publiques}
+\doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{class_global_a7fbd29575c7066d72bc663c63307b7bc}\label{class_global_a7fbd29575c7066d72bc663c63307b7bc} 
@@ -71,6 +71,12 @@ void {\bfseries Hide\+Licence} ()
 \Hypertarget{class_global_a75ad2bb779a66ded7449e202140818bf}\label{class_global_a75ad2bb779a66ded7449e202140818bf} 
 void {\bfseries diminue\+Etat\+General} ()
 \begin{DoxyCompactList}\small\item\em Réduit l\textquotesingle{}état général des bâtiments à chaque tour. \end{DoxyCompactList}\item 
+\Hypertarget{class_global_ae53eef271abf23b8a61ee13c5d6a98cb}\label{class_global_ae53eef271abf23b8a61ee13c5d6a98cb} 
+void {\bfseries don\+Argent\+Region} ()
+\item 
+\Hypertarget{class_global_aa8872079ec5f2efdca628d9852ad8455}\label{class_global_aa8872079ec5f2efdca628d9852ad8455} 
+void {\bfseries don\+Etat} ()
+\item 
 \Hypertarget{class_global_a572576b601b7fb3f3245ca2c8fe045a2}\label{class_global_a572576b601b7fb3f3245ca2c8fe045a2} 
 void {\bfseries set\+Niveau} (int niv)
 \item 
@@ -98,14 +104,14 @@ int {\bfseries get\+Moyenne\+Reputation} ()
 \Hypertarget{class_global_ad0789c87f4623cdccd4d1221987f6ea9}\label{class_global_ad0789c87f4623cdccd4d1221987f6ea9} 
 int {\bfseries get\+Moyenne\+Reussite} ()
 \end{DoxyCompactItemize}
-\doxysubsubsection*{Attributs publics}
+\doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{class_global_a00742945eba6c340ac0bcb448d3b99d3}\label{class_global_a00742945eba6c340ac0bcb448d3b99d3} 
-int\mbox{[}$\,$\mbox{]} {\bfseries eleves} = \{98,103,101,112,90\}
+int\mbox{[}$\,$\mbox{]} {\bfseries eleves} = \{260,290,250,270,210\}
 \item 
 \Hypertarget{class_global_adebabf3a1f0e13e3245e4aba22cd708d}\label{class_global_adebabf3a1f0e13e3245e4aba22cd708d} 
-int\mbox{[}$\,$\mbox{]} {\bfseries enseignants} = \{30,25,23,35,28\}
+int\mbox{[}$\,$\mbox{]} {\bfseries enseignants} = \{18,20,18,19,16\}
 \item 
 \Hypertarget{class_global_ae4545489793da7ac8d79e809e69bbee7}\label{class_global_ae4545489793da7ac8d79e809e69bbee7} 
 int\mbox{[}$\,$\mbox{]} {\bfseries reputation} = \{45,60,48,73,51\}
@@ -117,40 +123,28 @@ int\mbox{[}$\,$\mbox{]} {\bfseries etat\+\_\+general} = \{30,40,32,42,48\}
 int\mbox{[}$\,$\mbox{]} {\bfseries taux\+\_\+reussite} = \{70,66,62,79,75\}
 \item 
 \Hypertarget{class_global_a3d4c362e548b4a879440b5be2e318ead}\label{class_global_a3d4c362e548b4a879440b5be2e318ead} 
-int {\bfseries gain} = 0
-\item 
-\Hypertarget{class_global_acd5e7726f889f6cc215f393b09263434}\label{class_global_acd5e7726f889f6cc215f393b09263434} 
-int {\bfseries start\+LVL\+\_\+eleves} = 0
-\item 
-\Hypertarget{class_global_a9d2ce8c638872aee0e5fc3cfd5443ecd}\label{class_global_a9d2ce8c638872aee0e5fc3cfd5443ecd} 
-int {\bfseries start\+LVL\+\_\+money} = 0
-\item 
-\Hypertarget{class_global_ac8b8e16d87ba53fe1e3bf3a291477a6a}\label{class_global_ac8b8e16d87ba53fe1e3bf3a291477a6a} 
-int {\bfseries start\+LVL\+\_\+reputation} = 50
-\item 
-\Hypertarget{class_global_a62dc0be54eb7fc42d6dc2ad22f41612c}\label{class_global_a62dc0be54eb7fc42d6dc2ad22f41612c} 
-int {\bfseries start\+LVL\+\_\+etat\+\_\+general} = 50
-\item 
-\Hypertarget{class_global_abea0a4e10fb5148ffb5d8f463845cf4d}\label{class_global_abea0a4e10fb5148ffb5d8f463845cf4d} 
-int {\bfseries start\+LVL\+\_\+taux\+\_\+reussite} = 50
+int {\bfseries gain} = -\/1000000
 \item 
 \Hypertarget{class_global_a676e7828f081f2e11978399560f70a25}\label{class_global_a676e7828f081f2e11978399560f70a25} 
 int {\bfseries son\+Value}
+\item 
+\Hypertarget{class_global_a854f00056e0f5c9c8d2db9e705d4f719}\label{class_global_a854f00056e0f5c9c8d2db9e705d4f719} 
+int {\bfseries niveau}
 \item 
 \Hypertarget{class_global_a267c6588466864a8873302d392688d00}\label{class_global_a267c6588466864a8873302d392688d00} 
 float {\bfseries current\+Money} = 0
 \item 
 \Hypertarget{class_global_a50036b4840c104e17e75d9b890698bf2}\label{class_global_a50036b4840c104e17e75d9b890698bf2} 
-float {\bfseries target\+Money} = 50000
+float {\bfseries target\+Money} = 10000000
 \item 
 \Hypertarget{class_global_a8cfc1eccfadd2a94dfa0a83bac25f542}\label{class_global_a8cfc1eccfadd2a94dfa0a83bac25f542} 
 Audio\+Stream\+Player {\bfseries \+\_\+audio\+Player}
 \end{DoxyCompactItemize}
 
 
-\doxysubsection{Description détaillée}
+\doxysubsection{Detailed Description}
 Classe globale utilisée pour gérer les paramètres, scènes et les dfférentes données partagées dans le jeu. 
 
-La documentation de cette classe a été générée à partir du fichier suivant \+:\begin{DoxyCompactItemize}
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
 C\+:/\+Users/valfl/\+Desktop/src/30-\/\+Aerial\+Camera/scripts/Global.\+cs\end{DoxyCompactItemize}

@@ -1,22 +1,58 @@
-\doxysection{Référence de la classe Button\+Quit}
+\doxysection{Button\+Quit Class Reference}
 \hypertarget{class_button_quit}{}\label{class_button_quit}\index{ButtonQuit@{ButtonQuit}}
-Graphe d\textquotesingle{}héritage de Button\+Quit\+:\begin{figure}[H]
+
+
+Classe représentant un bouton de quitter dans le jeu.  
+
+
+Inheritance diagram for Button\+Quit\+:\begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[height=2.000000cm]{class_button_quit}
 \end{center}
 \end{figure}
-\doxysubsubsection*{Fonctions membres publiques}
+\doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{class_button_quit_acb7ccd417ab5a02e9944586efeb45670}\label{class_button_quit_acb7ccd417ab5a02e9944586efeb45670} 
-override void {\bfseries \+\_\+\+Ready} ()
-\item 
-\Hypertarget{class_button_quit_ac6928b9d60eced02073913881bb6c925}\label{class_button_quit_ac6928b9d60eced02073913881bb6c925} 
-override void {\bfseries \+\_\+\+Process} (double delta)
-\end{DoxyCompactItemize}
+override void \mbox{\hyperlink{class_button_quit_acb7ccd417ab5a02e9944586efeb45670}{\+\_\+\+Ready}} ()
+\begin{DoxyCompactList}\small\item\em Méthode appelée lorsque le nœud entre dans l\textquotesingle{}arbre de scène pour la première fois. \end{DoxyCompactList}\item 
+override void \mbox{\hyperlink{class_button_quit_ac6928b9d60eced02073913881bb6c925}{\+\_\+\+Process}} (double delta)
+\begin{DoxyCompactList}\small\item\em Méthode appelée à chaque frame. \textquotesingle{}delta\textquotesingle{} est le temps écoulé depuis la frame précédente. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
-La documentation de cette classe a été générée à partir du fichier suivant \+:\begin{DoxyCompactItemize}
+\doxysubsection{Detailed Description}
+Classe représentant un bouton de quitter dans le jeu. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_button_quit_ac6928b9d60eced02073913881bb6c925}\index{ButtonQuit@{ButtonQuit}!\_Process@{\_Process}}
+\index{\_Process@{\_Process}!ButtonQuit@{ButtonQuit}}
+\doxysubsubsection{\texorpdfstring{\_Process()}{\_Process()}}
+{\footnotesize\ttfamily \label{class_button_quit_ac6928b9d60eced02073913881bb6c925} 
+override void Button\+Quit.\+\_\+\+Process (\begin{DoxyParamCaption}\item[{double}]{delta}{}\end{DoxyParamCaption})}
+
+
+
+Méthode appelée à chaque frame. \textquotesingle{}delta\textquotesingle{} est le temps écoulé depuis la frame précédente. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta} & Temps écoulé depuis la frame précédente. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_button_quit_acb7ccd417ab5a02e9944586efeb45670}\index{ButtonQuit@{ButtonQuit}!\_Ready@{\_Ready}}
+\index{\_Ready@{\_Ready}!ButtonQuit@{ButtonQuit}}
+\doxysubsubsection{\texorpdfstring{\_Ready()}{\_Ready()}}
+{\footnotesize\ttfamily \label{class_button_quit_acb7ccd417ab5a02e9944586efeb45670} 
+override void Button\+Quit.\+\_\+\+Ready (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Méthode appelée lorsque le nœud entre dans l\textquotesingle{}arbre de scène pour la première fois. 
+
+Récupère le nœud du bouton "{}\+Button\+Quit"{} dans le conteneur "{}\+VBox\+Container"{}.
+
+Ajoute un gestionnaire d\textquotesingle{}événement pour l\textquotesingle{}événement "{}\+Pressed"{} du bouton.
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
 C\+:/\+Users/valfl/\+Desktop/src/30-\/\+Aerial\+Camera/scripts/Button\+Quit.\+cs\end{DoxyCompactItemize}

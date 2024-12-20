@@ -23,19 +23,30 @@
  @licend  The above is the entire license notice for the JavaScript code in this file
 */
 var menudata={children:[
-{text:"Page principale",url:"index.html"},
-{text:"Paquetages",url:"namespaces.html",children:[
-{text:"Liste des paquetages",url:"namespaces.html"}]},
+{text:"Main Page",url:"index.html"},
+{text:"Related Pages",url:"pages.html"},
+{text:"Packages",url:"namespaces.html",children:[
+{text:"Package List",url:"namespaces.html"}]},
 {text:"Classes",url:"annotated.html",children:[
-{text:"Liste des classes",url:"annotated.html"},
-{text:"Index des classes",url:"classes.html"},
-{text:"Hiérarchie des classes",url:"hierarchy.html"},
-{text:"Membres de classe",url:"functions.html",children:[
-{text:"Tout",url:"functions.html",children:[
+{text:"Class List",url:"annotated.html"},
+{text:"Class Index",url:"classes.html"},
+{text:"Class Hierarchy",url:"hierarchy.html"},
+{text:"Class Members",url:"functions.html",children:[
+{text:"All",url:"functions.html",children:[
 {text:"_",url:"functions.html#index__5F"},
+{text:"a",url:"functions.html#index_a"},
 {text:"d",url:"functions.html#index_d"},
 {text:"g",url:"functions.html#index_g"},
 {text:"h",url:"functions.html#index_h"},
+{text:"n",url:"functions.html#index_n"},
+{text:"r",url:"functions.html#index_r"},
 {text:"s",url:"functions.html#index_s"}]},
-{text:"Fonctions",url:"functions_func.html"},
+{text:"Functions",url:"functions_func.html",children:[
+{text:"_",url:"functions_func.html#index__5F"},
+{text:"a",url:"functions_func.html#index_a"},
+{text:"d",url:"functions_func.html#index_d"},
+{text:"h",url:"functions_func.html#index_h"},
+{text:"n",url:"functions_func.html#index_n"},
+{text:"r",url:"functions_func.html#index_r"},
+{text:"s",url:"functions_func.html#index_s"}]},
 {text:"Variables",url:"functions_vars.html"}]}]}]}
