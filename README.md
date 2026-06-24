@@ -1,39 +1,39 @@
-# Projet : MOR-24-T3-B (Team : C# PARTY) <img src="screenshot/logoT3.png" align="right" width="100">
+# Project: IUT Director (Team: C# PARTY) <img src="screenshot/logoT3.png" align="right" width="100">
 
 ## Introduction
-Dans le cadre de notre deuxième année de BUT Informatique à l'IUT Robert Schuman, nous devons réaliser un projet long, appelé T3, sur trois mois. Notre thème consiste à développer un jeu sérieux sur le thème du directeur d’IUT, inspiré du travail des étudiants de la promotion précédente. Le but est de créer un jeu ludique qui sensibilise les joueurs aux responsabilités d’un directeur, en abordant des enjeux comme la gestion des ressources et l’innovation.
+As part of our second year of the BUT Computer Science program at IUT Robert Schuman, we have to carry out a long project, called T3, over three months. Our theme involves developing a serious game on the theme of the IUT director, inspired by the work of students from the previous cohort. The goal is to create a fun game that raises players' awareness of a director's responsibilities, addressing issues such as resource management and innovation.
 
-Les enjeux du projet incluent la conception d’un jeu à la fois amusant et instructif, tout en respectant les contraintes de temps et inspiré du cahier des charges de la promotion précédente.
+The project's challenges include designing a game that is both entertaining and instructive, while respecting time constraints and drawing inspiration from the previous cohort's specifications.
 
 ## Description
-Pour représenter le travail du directeur de l'IUT, nous avons décidé de développer une application de gestion qui simule le travail quotidien du directeur (gestion des ressources, des bâtiments, des étudiants et enseignants) où le joueur a pour objectif d'effectuer les meilleures décisions en fonction de l'argent qui est à sa disposition. Le jeu se déroule en 15 tours avec 3 niveaux de difficulté croissants (on commence par gérer un seul bâtiment, puis trois et enfin 5) : on a donc 5 tours par niveau.
+To represent the work of the IUT director, we decided to develop a management application that simulates the director's daily work (managing resources, buildings, students and teachers), where the player's objective is to make the best decisions based on the money available to them. The game takes place over 15 turns with 3 increasing levels of difficulty (you start by managing a single building, then three, and finally 5): so there are 5 turns per level.
 
-## Capture d'écran
-Voici une capture d'écran pour vous donner un aperçu :
+## Screenshot
+Here is a screenshot to give you an overview:
 
-![Capture d'écran](screenshot/game.png)
+![Screenshot](screenshot/game.png)
 
-## Téléchargement
-Vous pouvez télécharger le projet à partir des liens suivants :
+## Download
+You can download the project from the following links:
 
-- **Version Windows** : [Télécharger sur Windows](download/Windows/)
-- **Version MacOS** : [Télécharger sur MacOS](download/MacOS/)
-- **Version Linux** : [Télécharger sur Linux](download/Linux/)
+- **Windows Version**: [Download for Windows](download/Windows/)
+- **MacOS Version**: [Download for MacOS](download/MacOS/)
+- **Linux Version**: [Download for Linux](download/Linux/)
 
-## Instructions d'installation et de lancement
-Pour installer et lancer le projet, suivez ces étapes :
+## Installation and Launch Instructions
+To install and launch the project, follow these steps:
 
-1. Cliquez sur un des liens ci-dessus correspondant à votre système d'exploitation pour vous rendre dans le dossier où se trouve le projet 
+1. Click on one of the links above corresponding to your operating system to go to the folder where the project is located 
 
-2. Téléchargez le dossier courant en cliquant sur "Code" et téléchargez-le en .zip ou .tar
+2. Download the current folder by clicking on "Code" and download it as .zip or .tar
 
-3. Décompressez-le et lancez l'exécutable
+3. Extract it and run the executable
 
-## Auteurs
+## Authors
 - Valentin FLETSCHINGER
 - Luca VALLET
 - Dylan RAKOTOMAHEFA
 - Victor HATT
 
-## Licence
-Ce projet est sous licence MIT. Consultez le fichier [LICENSE](src/LICENSE) pour plus d'informations.
+## License
+This project is under the MIT license. See the [LICENSE](src/LICENSE) file for more information.
